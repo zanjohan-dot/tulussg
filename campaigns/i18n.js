@@ -61,6 +61,8 @@ TulusI18n.register({
     "monthly.p": "Every third Sunday of the month at OKA, 10am–12pm. The type of activity will be announced later.",
     "monthly.dates": "Upcoming third Sundays",
     "directions.cta": "Open walking directions",
+    "monthly.details": "10am–12pm · OKA · Activity to be announced",
+    "monthly.time": "10am–12pm · OKA",
   },
 
   id: {
@@ -113,6 +115,8 @@ TulusI18n.register({
     "monthly.p": "Setiap Minggu ketiga setiap bulan di OKA, pukul 10.00–12.00. Jenis kegiatan akan diumumkan kemudian.",
     "monthly.dates": "Minggu ketiga mendatang",
     "directions.cta": "Buka petunjuk jalan kaki",
+    "monthly.details": "10.00–12.00 · OKA · Jenis kegiatan akan diumumkan",
+    "monthly.time": "10.00–12.00 · OKA",
   },
 
   tl: {
@@ -165,6 +169,8 @@ TulusI18n.register({
     "monthly.p": "Tuwing ikatlong Linggo ng buwan sa OKA, 10am–12pm. Iaanunsyo sa ibang pagkakataon ang uri ng aktibidad.",
     "monthly.dates": "Mga susunod na ikatlong Linggo",
     "directions.cta": "Buksan ang walking directions",
+    "monthly.details": "10am–12pm · OKA · Iaanunsyo pa ang aktibidad",
+    "monthly.time": "10am–12pm · OKA",
   },
 
   my: {
@@ -217,6 +223,8 @@ TulusI18n.register({
     "monthly.p": "လစဉ် တတိယ တနင်္ဂနွေနေ့တိုင်း OKA တွင် နံနက် 10 နာရီမှ မွန်းတည့် 12 နာရီအထိ ကျင်းပပါမည်။ လှုပ်ရှားမှု အမျိုးအစားကို နောက်မှ ကြေညာပါမည်။",
     "monthly.dates": "လာမည့် တတိယ တနင်္ဂနွေနေ့များ",
     "directions.cta": "လမ်းလျှောက်လမ်းညွှန် ဖွင့်ရန်",
+    "monthly.details": "နံနက် 10 နာရီမှ မွန်းတည့် 12 နာရီ · OKA · လှုပ်ရှားမှုကို နောက်မှ ကြေညာပါမည်။",
+    "monthly.time": "နံနက် 10 နာရီမှ မွန်းတည့် 12 နာရီ · OKA",
   },
   // Bengali: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
   bn: {
@@ -269,6 +277,8 @@ TulusI18n.register({
     "monthly.p": "প্রতি মাসের তৃতীয় রবিবার OKA-তে, সকাল ১০টা থেকে দুপুর ১২টা পর্যন্ত। কার্যক্রমের ধরন পরে জানানো হবে।",
     "monthly.dates": "আগামী তৃতীয় রবিবারগুলো",
     "directions.cta": "হাঁটার নির্দেশনা খুলুন",
+    "monthly.details": "সকাল ১০টা–দুপুর ১২টা · OKA · কার্যক্রম পরে জানানো হবে",
+    "monthly.time": "সকাল ১০টা–দুপুর ১২টা · OKA",
   },
   // Tamil: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
   ta: {
@@ -321,6 +331,8 @@ TulusI18n.register({
     "monthly.p": "ஒவ்வொரு மாதமும் மூன்றாவது ஞாயிற்றுக்கிழமை OKA-வில் காலை 10 முதல் நண்பகல் 12 மணி வரை நடைபெறும். நடவடிக்கையின் வகை பின்னர் அறிவிக்கப்படும்.",
     "monthly.dates": "வரவிருக்கும் மூன்றாவது ஞாயிற்றுக்கிழமைகள்",
     "directions.cta": "நடந்து செல்லும் வழிகாட்டியைத் திறக்கவும்",
+    "monthly.details": "காலை 10 முதல் நண்பகல் 12 மணி · OKA · நடவடிக்கை பின்னர் அறிவிக்கப்படும்",
+    "monthly.time": "காலை 10 முதல் நண்பகல் 12 மணி · OKA",
   },
   // Simplified Chinese: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
   zh: {
@@ -373,5 +385,7 @@ TulusI18n.register({
     "monthly.p": "每月第三个星期日上午10点至中午12点在 OKA 举行。活动类型稍后公布。",
     "monthly.dates": "即将到来的第三个星期日",
     "directions.cta": "查看步行路线",
+    "monthly.details": "上午10点至中午12点 · OKA · 活动类型稍后公布",
+    "monthly.time": "上午10点至中午12点 · OKA",
   },
 });

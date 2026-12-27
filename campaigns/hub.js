@@ -12,7 +12,7 @@
   var D = window.TULUS_DATES;
   var root = document.getElementById('directory');
   var CATS = ['sports', 'stories', 'learning', 'community'];
-  var state = { view: 'cards', cat: 'all', month: null };
+  var state = { view: new URLSearchParams(location.search).get('view') === 'calendar' ? 'calendar' : 'cards', cat: 'all', month: null };
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -136,6 +136,12 @@
       if (rc && rc !== pe) add(rc, 'regCloses', c);
       add(c.eventDate, 'event', c);
     });
+    // Recurring sports sessions are calendar-only, not campaign cards.
+    if (state.cat === 'all' || state.cat === 'sports') {
+      (window.TULUS_SPORTS_SESSIONS || []).forEach(function (s) {
+        add(s.date, 'event', { calendarOnly: true, titleKey: 'monthly.title', detailsKey: 'monthly.details', order: 4, pub: s.date < D.sgDate(nowMs()) ? 'completed' : 'coming-soon' });
+      });
+    }
     return out.sort(function (a, b) { return a.day < b.day ? -1 : a.day > b.day ? 1 : (a.c.order || 0) - (b.c.order || 0); });
   }
   function monthOf(ymd) { return ymd.slice(0, 7); }
@@ -190,10 +196,9 @@
       var cell = el('div', 'cal-day' + (ymd === today ? ' is-today' : ''));
       cell.appendChild(el('span', 'cal-num', num(d)));
       ms.filter(function (x) { return x.day === ymd; }).forEach(function (x) {
-        var chip = el('a', 'cal-chip kind-' + x.kind + ' st-' + x.c.pub);
-        chip.href = href(x.c);
-        chip.tabIndex = -1;
-        chip.appendChild(el('span', 'cal-chip-text', t('campaign.' + x.c.slug + '.title')));
+        var chip = el(x.c.calendarOnly ? 'span' : 'a', 'cal-chip kind-' + x.kind + ' st-' + x.c.pub);
+        if (!x.c.calendarOnly) { chip.href = href(x.c); chip.tabIndex = -1; }
+        chip.appendChild(el('span', 'cal-chip-text', t(x.c.titleKey || ('campaign.' + x.c.slug + '.title'))));
         cell.appendChild(chip);
       });
       grid.appendChild(cell);
@@ -207,8 +212,8 @@
       var ol = el('ol', 'cal-agenda');
       monthMs.forEach(function (x) {
         var li = el('li');
-        var a = el('a', 'cal-item kind-' + x.kind);
-        a.href = href(x.c);
+        var a = el(x.c.calendarOnly ? 'div' : 'a', 'cal-item kind-' + x.kind);
+        if (!x.c.calendarOnly) a.href = href(x.c);
         var day = el('span', 'cal-item-date');
         var dow = new Date(Date.parse(x.day + 'T00:00:00Z')).getUTCDay();
         day.appendChild(el('span', 'cal-item-dow', t('date.weekdays').split(',')[dow]));
@@ -216,9 +221,10 @@
         a.appendChild(day);
         var txt = el('span', 'cal-item-text');
         txt.appendChild(el('span', 'cal-item-kind', t('kind.' + x.kind)));
-        txt.appendChild(el('span', 'cal-item-title', t('campaign.' + x.c.slug + '.title')));
+        txt.appendChild(el('span', 'cal-item-title', t(x.c.titleKey || ('campaign.' + x.c.slug + '.title'))));
+        if (x.c.detailsKey || x.c.eventTime) txt.appendChild(el('span', 'cal-item-kind', t(x.c.detailsKey || 'monthly.time')));
         a.appendChild(txt);
-        a.appendChild(statusPill(x.c.pub));
+        if (!x.c.calendarOnly) a.appendChild(statusPill(x.c.pub));
         li.appendChild(a);
         ol.appendChild(li);
       });

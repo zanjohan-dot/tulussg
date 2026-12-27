@@ -90,7 +90,9 @@
   "monthly.title": "ed642fd4d458",
   "monthly.p": "858e75732e96",
   "monthly.dates": "e0b46f1a006b",
-  "directions.cta": "559da9801de1"
+  "directions.cta": "559da9801de1",
+  "monthly.details": "8150d24c8434",
+  "monthly.time": "8a4aa980c550"
  },
  "campaigns/share-your-story/i18n.js": {
   "meta.title": "4a01db6f9223",
@@ -358,14 +360,17 @@
   "banner.note": "66c88be056ec",
   "partners.title": "89165b7aed7b",
   "directions.title": "5f0f4299958e",
-  "directions.p": "19fee354c1ca",
+  "directions.p": "c2189c509731",
   "directions.cta": "559da9801de1",
   "monthly.title": "ed642fd4d458",
   "monthly.p": "858e75732e96",
   "monthly.dates": "e0b46f1a006b",
   "facts.timeFull": "1bcc0156b252",
   "facts.venueFull": "3df153ad57c6",
-  "facts.registrationFull": "71fd7c54484f"
+  "facts.registrationFull": "71fd7c54484f",
+  "directions.sheltered": "736a1ad78371",
+  "directions.walk": "13e03decb5ef",
+  "monthly.calendar": "ed2b87b1cc44"
  },
  "assets/i18n/site.js": {
   "site.home": "aef1479beb6f",
@@ -444,6 +449,10 @@
   "act.singing": "311ab7b6c410",
   "act.singing.alt": "77aaffdc1160",
   "act.feat.date": "41c7f277a88b",
+  "act.feat.time": "1bcc0156b252",
+  "act.feat.notice": "97d8d6031662",
+  "act.feat.sheltered": "736a1ad78371",
+  "act.feat.walk": "13e03decb5ef",
   "act.feat.title": "699092e611af",
   "act.note2": "37f32b60c717",
   "home.sections": "9bae918add9a",

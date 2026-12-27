@@ -40,7 +40,7 @@ TulusI18n.register({
     'banner.note': "Illustration only.",
     "partners.title": "In collaboration with",
     "directions.title": "How to get there",
-    "directions.p": "Take the MRT to Kallang (EW10). From the station, follow walking directions to 9 Stadium Link. Allow around 10 minutes and follow the venue signs.",
+    "directions.p": "Choose either station to open walking directions to OKA. From Stadium MRT, follow the sheltered walkways and venue signs.",
     "directions.cta": "Open walking directions",
     "monthly.title": "Monthly sports activities",
     "monthly.p": "Every third Sunday of the month at OKA, 10am–12pm. The type of activity will be announced later.",
@@ -48,6 +48,9 @@ TulusI18n.register({
     "facts.timeFull": "10am – 12pm",
     "facts.venueFull": "Old Kallang Airport (OKA)",
     "facts.registrationFull": "Registration coming soon. Walk-ins welcome.",
+    "directions.sheltered": "Sheltered walking route",
+    "directions.walk": "Walking route",
+    "monthly.calendar": "View events calendar",
   },
 
   id: {
@@ -79,7 +82,7 @@ TulusI18n.register({
     'banner.note': "Hanya ilustrasi.",
     "partners.title": "Berkolaborasi dengan",
     "directions.title": "Cara menuju lokasi",
-    "directions.p": "Naik MRT ke Kallang (EW10). Dari stasiun, ikuti petunjuk jalan kaki menuju 9 Stadium Link. Sediakan sekitar 10 menit dan ikuti petunjuk lokasi.",
+    "directions.p": "Pilih salah satu stasiun untuk membuka petunjuk berjalan kaki ke OKA. Dari MRT Stadium, ikuti jalur pejalan kaki beratap dan petunjuk lokasi.",
     "directions.cta": "Buka petunjuk jalan kaki",
     "monthly.title": "Kegiatan olahraga bulanan",
     "monthly.p": "Setiap Minggu ketiga setiap bulan di OKA, pukul 10.00–12.00. Jenis kegiatan akan diumumkan kemudian.",
@@ -87,6 +90,9 @@ TulusI18n.register({
     "facts.timeFull": "10.00 – 12.00",
     "facts.venueFull": "Old Kallang Airport (OKA)",
     "facts.registrationFull": "Pendaftaran segera dibuka. Peserta yang datang langsung dipersilakan.",
+    "directions.sheltered": "Jalur pejalan kaki beratap",
+    "directions.walk": "Jalur jalan kaki",
+    "monthly.calendar": "Lihat kalender acara",
   },
 
   tl: {
@@ -118,7 +124,7 @@ TulusI18n.register({
     'banner.note': "Ilustrasyon lamang.",
     "partners.title": "Sa pakikipagtulungan sa",
     "directions.title": "Paano pumunta",
-    "directions.p": "Sumakay ng MRT papuntang Kallang (EW10). Mula sa station, sundan ang walking directions papuntang 9 Stadium Link. Maglaan ng humigit-kumulang 10 minuto at sundan ang mga karatula.",
+    "directions.p": "Piliin ang alinmang station para buksan ang walking directions papuntang OKA. Mula sa Stadium MRT, sundan ang mga covered walkway at karatula ng venue.",
     "directions.cta": "Buksan ang walking directions",
     "monthly.title": "Buwanang sports activities",
     "monthly.p": "Tuwing ikatlong Linggo ng buwan sa OKA, 10am–12pm. Iaanunsyo sa ibang pagkakataon ang uri ng aktibidad.",
@@ -126,6 +132,9 @@ TulusI18n.register({
     "facts.timeFull": "10am – 12pm",
     "facts.venueFull": "Old Kallang Airport (OKA)",
     "facts.registrationFull": "Malapit nang magbukas ang registration. Puwede ang walk-in.",
+    "directions.sheltered": "May bubong na daanan",
+    "directions.walk": "Ruta sa paglalakad",
+    "monthly.calendar": "Tingnan ang kalendaryo ng mga event",
   },
 
   my: {
@@ -157,7 +166,7 @@ TulusI18n.register({
     'banner.note': "သရုပ်ဖော်ပုံသာ ဖြစ်ပါသည်။",
     "partners.title": "ပူးပေါင်းဆောင်ရွက်သူများ",
     "directions.title": "သွားရောက်ပုံ",
-    "directions.p": "MRT ဖြင့် Kallang (EW10) ဘူတာသို့ သွားပါ။ ဘူတာမှ 9 Stadium Link သို့ လမ်းလျှောက်လမ်းညွှန်အတိုင်း သွားပါ။ 10 မိနစ်ခန့် အချိန်ထားပြီး ဆိုင်းဘုတ်များကို လိုက်နာပါ။",
+    "directions.p": "OKA သို့ လမ်းလျှောက်လမ်းညွှန်ကို ဖွင့်ရန် ဘူတာနှစ်ခုအနက် တစ်ခုကို ရွေးပါ။ Stadium MRT မှ အမိုးပါသော လမ်းလျှောက်လမ်းများနှင့် နေရာညွှန်ပြ ဆိုင်းဘုတ်များကို လိုက်ပါ။",
     "directions.cta": "လမ်းလျှောက်လမ်းညွှန် ဖွင့်ရန်",
     "monthly.title": "လစဉ် အားကစားလှုပ်ရှားမှုများ",
     "monthly.p": "လစဉ် တတိယ တနင်္ဂနွေနေ့တိုင်း OKA တွင် နံနက် 10 နာရီမှ မွန်းတည့် 12 နာရီအထိ ကျင်းပပါမည်။ လှုပ်ရှားမှု အမျိုးအစားကို နောက်မှ ကြေညာပါမည်။",
@@ -165,6 +174,9 @@ TulusI18n.register({
     "facts.timeFull": "နံနက် 10 နာရီ – မွန်းတည့် 12 နာရီ",
     "facts.venueFull": "Old Kallang Airport (OKA)",
     "facts.registrationFull": "စာရင်းသွင်းခြင်း မကြာမီ ဖွင့်ပါမည်။ စာရင်းမသွင်းဘဲ လာရောက်နိုင်ပါသည်။",
+    "directions.sheltered": "အမိုးပါသော လမ်းလျှောက်လမ်း",
+    "directions.walk": "လမ်းလျှောက်လမ်းကြောင်း",
+    "monthly.calendar": "ပွဲပြက္ခဒိန် ကြည့်ရန်",
   },
 
   // bn: AI-translated 16 Oct 2026, PENDING native-speaker review. Also carries the shared menu/footer/status
@@ -198,7 +210,7 @@ TulusI18n.register({
     'banner.note': "শুধু চিত্রণ।",
     "partners.title": "যৌথ আয়োজনে",
     "directions.title": "কীভাবে যাবেন",
-    "directions.p": "MRT-তে Kallang (EW10) স্টেশনে নামুন। স্টেশন থেকে 9 Stadium Link পর্যন্ত হাঁটার নির্দেশনা অনুসরণ করুন। প্রায় ১০ মিনিট সময় রাখুন এবং অনুষ্ঠানের নির্দেশক চিহ্ন অনুসরণ করুন।",
+    "directions.p": "OKA পর্যন্ত হাঁটার নির্দেশনা খুলতে যেকোনো একটি স্টেশন বেছে নিন। Stadium MRT থেকে ছাউনিযুক্ত পথ ও স্থান নির্দেশক চিহ্ন অনুসরণ করুন।",
     "directions.cta": "হাঁটার নির্দেশনা খুলুন",
     "monthly.title": "মাসিক খেলাধুলার কার্যক্রম",
     "monthly.p": "প্রতি মাসের তৃতীয় রবিবার OKA-তে, সকাল ১০টা থেকে দুপুর ১২টা পর্যন্ত। কার্যক্রমের ধরন পরে জানানো হবে।",
@@ -206,6 +218,9 @@ TulusI18n.register({
     "facts.timeFull": "সকাল ১০টা – দুপুর ১২টা",
     "facts.venueFull": "Old Kallang Airport (OKA)",
     "facts.registrationFull": "নিবন্ধন শীঘ্রই শুরু হবে। নিবন্ধন ছাড়াও আসা যাবে।",
+    "directions.sheltered": "ছাউনিযুক্ত হাঁটার পথ",
+    "directions.walk": "হাঁটার পথ",
+    "monthly.calendar": "অনুষ্ঠানের ক্যালেন্ডার দেখুন",
   },
 
   // ta: AI-translated 16 Oct 2026, PENDING native-speaker review. Also carries the shared menu/footer/status
@@ -239,7 +254,7 @@ TulusI18n.register({
     'banner.note': "விளக்கப்படம் மட்டுமே.",
     "partners.title": "இணைந்து நடத்துபவர்கள்",
     "directions.title": "எப்படி செல்வது",
-    "directions.p": "MRT மூலம் Kallang (EW10) நிலையத்திற்குச் செல்லுங்கள். அங்கிருந்து 9 Stadium Link வரை நடந்து செல்லும் வழிகாட்டியைப் பின்பற்றுங்கள். சுமார் 10 நிமிடங்கள் ஒதுக்கி, இடத்திலுள்ள வழிகாட்டிப் பலகைகளைப் பின்பற்றுங்கள்.",
+    "directions.p": "OKA வரை நடந்து செல்லும் வழிகாட்டியைத் திறக்க ஏதேனும் ஒரு நிலையத்தைத் தேர்ந்தெடுக்கவும். Stadium MRT நிலையத்திலிருந்து கூரையுள்ள நடைபாதைகளையும் வழிகாட்டிப் பலகைகளையும் பின்பற்றவும்.",
     "directions.cta": "நடந்து செல்லும் வழிகாட்டியைத் திறக்கவும்",
     "monthly.title": "மாதாந்திர விளையாட்டு நடவடிக்கைகள்",
     "monthly.p": "ஒவ்வொரு மாதமும் மூன்றாவது ஞாயிற்றுக்கிழமை OKA-வில் காலை 10 முதல் நண்பகல் 12 மணி வரை நடைபெறும். நடவடிக்கையின் வகை பின்னர் அறிவிக்கப்படும்.",
@@ -247,6 +262,9 @@ TulusI18n.register({
     "facts.timeFull": "காலை 10 – நண்பகல் 12 மணி",
     "facts.venueFull": "Old Kallang Airport (OKA)",
     "facts.registrationFull": "பதிவு விரைவில் தொடங்கும். பதிவு செய்யாமலும் நேரில் வரலாம்.",
+    "directions.sheltered": "கூரையுள்ள நடைபாதை",
+    "directions.walk": "நடைபாதை வழி",
+    "monthly.calendar": "நிகழ்வுக் காலண்டரைப் பார்க்கவும்",
   },
 
   // zh: AI-translated 16 Oct 2026, PENDING native-speaker review. Also carries the shared menu/footer/status
@@ -280,7 +298,7 @@ TulusI18n.register({
     'banner.note': "仅为示意图。",
     "partners.title": "合作伙伴",
     "directions.title": "如何前往",
-    "directions.p": "乘坐地铁至 Kallang 加冷站（EW10）。从车站步行至 9 Stadium Link，建议预留约10分钟，并遵循现场指示牌。",
+    "directions.p": "选择任一车站即可打开前往 OKA 的步行导航。从体育场地铁站出发，请沿有遮盖的步道及场地指示牌前行。",
     "directions.cta": "查看步行路线",
     "monthly.title": "每月体育活动",
     "monthly.p": "每月第三个星期日上午10点至中午12点在 OKA 举行。活动类型稍后公布。",
@@ -288,5 +306,8 @@ TulusI18n.register({
     "facts.timeFull": "上午10点至中午12点",
     "facts.venueFull": "Old Kallang Airport（OKA）",
     "facts.registrationFull": "报名即将开始，欢迎直接到场。",
+    "directions.sheltered": "有遮盖的步行路线",
+    "directions.walk": "步行路线",
+    "monthly.calendar": "查看活动日历",
   },
 });

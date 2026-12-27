@@ -855,6 +855,16 @@ html:is([lang="my"],[lang="bn"],[lang="ta"],[lang="zh-Hans"]) .feat-t{font-famil
   #s3 .cta-row{margin-top:10px}
   #s3 .cta-btn.cta-alt{padding:8px 12px}
 }
+
+/* Sports carnival details — keep the slide readable on short mobile screens. */
+#s2 .feat-address{font-size:12px;line-height:1.35;color:var(--muted)}
+#s2 .feat-notice{max-width:760px;margin:8px 0 0;font-size:12px;line-height:1.4;color:var(--ink)}
+#s2 .feat-directions{max-width:760px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:8px}
+#s2 .feat-directions a{display:flex;align-items:center;justify-content:space-between;gap:5px;color:var(--ink);text-decoration:none;background:var(--white);border:1px solid rgba(196,98,45,.3);border-radius:9px;padding:8px 10px;font-size:12px;line-height:1.3}
+#s2 .feat-directions a small{display:block;color:var(--muted);font-size:11px}
+#s2 .feat-directions a:hover,#s2 .feat-directions a:focus-visible{border-color:var(--terra);outline-color:var(--terra)}
+#s2.active{overflow-y:auto;overscroll-behavior:contain;align-items:safe center}
+@media(max-width:768px){#s2 .feat-address,#s2 .feat-notice{font-size:11px}#s2 .feat-directions a{padding:6px 8px;font-size:11px}#s2 .feat-directions a small{font-size:10px}#s2 .feat-directions{margin-top:6px}#s2 .feat-notice{margin-top:6px}}
 </style>
 <link href="/campaigns/shared/lang-info.css" rel="stylesheet"/>
 </head>
@@ -966,13 +976,15 @@ html:is([lang="my"],[lang="bn"],[lang="ta"],[lang="zh-Hans"]) .feat-t{font-famil
 <!-- Visitor review (18 Oct 2026, PREVIEW): the confirmed event first, as its own card; only CONFIRMED facts
              (date, five beginner-friendly sports stations, no experience needed). Venue, time and registration: not announced. -->
 <a aria-label="TulusSG 运动嘉年华，2027年1月17日（周日）" class="feat anim" data-i18n-attr="aria-label:act.carnival.aria" href="/campaigns/sports-carnival/zh/">
-<span aria-hidden="true" class="feat-date"><span class="cal-band" data-i18n="act.carnival.dow">周日</span><span class="cal-day">10</span><span class="cal-mon" data-i18n="act.carnival.month">2027年1月</span></span>
+<span aria-hidden="true" class="feat-date"><span class="cal-band" data-i18n="act.carnival.dow">周日</span><span class="cal-day">17</span><span class="cal-mon" data-i18n="act.carnival.month">2027年1月</span></span>
 <span class="feat-body">
 <span class="feat-t" data-i18n="act.feat.title">TulusSG 运动嘉年华</span>
-<span class="feat-meta"><span class="feat-d" data-i18n="act.feat.date">2027年1月17日</span><span aria-hidden="true" class="feat-sep"> · </span><span class="feat-s" data-i18n="status.coming-soon">即将推出</span></span>
+<span class="feat-meta"><span class="feat-d" data-i18n="act.feat.date">2027年1月17日</span><span aria-hidden="true" class="feat-sep"> · </span><span class="feat-s" data-i18n="act.feat.time">上午10点至中午12点</span></span><span class="feat-address"><strong>Old Kallang Airport (OKA)</strong> · 9 Stadium Link, Singapore 397750</span>
 </span>
 <picture class="feat-pic"><source srcset="/campaigns/sports-carnival/banner-800.webp" type="image/webp"/><img alt="" height="300" loading="lazy" src="/campaigns/sports-carnival/banner-800.jpg" width="800"/></picture>
 </a>
+<p class="feat-notice" data-i18n="act.feat.notice">报名即将开始。欢迎直接到场。到场礼品仅为最先报名的20人预留。</p>
+<div class="feat-directions"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Stadium+MRT+Station&amp;destination=9+Stadium+Link%2C+Singapore+397750&amp;travelmode=walking" target="_blank" rel="noopener"><span><strong>Stadium MRT (CC6)</strong><small data-i18n="act.feat.sheltered">有遮盖的步行路线</small></span><span aria-hidden="true">↗</span></a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Kallang+MRT+Station&amp;destination=9+Stadium+Link%2C+Singapore+397750&amp;travelmode=walking" target="_blank" rel="noopener"><span><strong>Kallang MRT (EW10)</strong><small data-i18n="act.feat.walk">步行路线</small></span><span aria-hidden="true">↗</span></a></div>
 <div class="act-grid ideas anim">
 <figure class="act"><img alt="插图：女性在水库划皮划艇" data-i18n-attr="alt:act.kayaking.alt" height="200" loading="lazy" src="/assets/activities/kayaking.jpg" width="200"/><figcaption data-i18n="act.kayaking">皮划艇</figcaption></figure>
 <figure class="act"><img alt="插图：女性在球场上踢足球" data-i18n-attr="alt:act.football.alt" height="200" loading="lazy" src="/assets/activities/football.jpg" width="200"/><figcaption data-i18n="act.football">足球</figcaption></figure>

@@ -75,11 +75,18 @@ window.TULUS_CAMPAIGNS = [
     status: 'coming-soon',
     form: false,
     eventDate: '2027-01-17',
+    eventTime: '10:00–12:00',
     order: 3,
     image: '/campaigns/sports-carnival/card-640.jpg',
     imageFocus: '50% 50%',
   },
 ];
+
+// Calendar-only dates verified against TulusSG Google Calendar (27 Dec 2026).
+// January's carnival is already a campaign; do not add a duplicate marker.
+window.TULUS_SPORTS_SESSIONS = ["2027-02-21","2027-03-21","2027-04-18","2027-05-16","2027-06-20","2027-07-18","2027-08-15","2027-09-19","2027-10-17","2027-11-21","2027-12-19"].map(function (date) {
+  return { date: date, time: '10:00–12:00', category: 'sports', location: 'OKA' };
+});
 
 (function () {
   var DAY = 86400000;
