@@ -358,7 +358,7 @@
   "lang.notice": "500a87e74d36",
   "banner.alt": "7caf63d203c0",
   "banner.note": "66c88be056ec",
-  "partners.title": "89165b7aed7b",
+  "partners.title": "5dab502bfba3",
   "directions.title": "5f0f4299958e",
   "directions.p": "c2189c509731",
   "directions.cta": "559da9801de1",
@@ -370,7 +370,9 @@
   "facts.registrationFull": "71fd7c54484f",
   "directions.sheltered": "736a1ad78371",
   "directions.walk": "13e03decb5ef",
-  "monthly.calendar": "ed2b87b1cc44"
+  "monthly.calendar": "ed2b87b1cc44",
+  "collaborators.title": "439c0bddcded",
+  "organiser.title": "aa1c556724ff"
  },
  "assets/i18n/site.js": {
   "site.home": "aef1479beb6f",
