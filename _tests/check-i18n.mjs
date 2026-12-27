@@ -95,7 +95,7 @@ const KEEP_LATIN = new Set(['TulusSG', 'Share', 'Your', 'Story', 'WhatsApp', 'Fa
   // main website: names, brands and sports kept in Latin script
   'Johan', 'Vijaikumar', 'Rangabashayam', 'Vijai', 'Zulkarnaen', 'Abdullah', 'Zul', 'SportSG', 'LinkedIn', 'Piloxing', 'Kahtel', 'Media', 'Outsidein',
   'Motion', 'Facilitators', 'Project', 'Affirmative', 'People', 'asia', 'Floorball', 'Pickleball', 'Netball', 'floorball',
-  'pickleball', 'netball', 'piloxing', 'Kayak', 'Kayaking', 'Badminton', 'Basketball', 'Football', 'Singapore', 'Partners']);
+  'pickleball', 'netball', 'piloxing', 'Kayak', 'Kayaking', 'Badminton', 'Basketball', 'Football', 'Singapore', 'Partners', 'Old', 'Kallang', 'Airport', 'OKA', 'MRT', 'EW', 'Stadium', 'Link', 'am', 'pm']);
 const NON_LATIN = ['my', 'bn', 'ta', 'zh'];
 // Numbers in a text, whatever digits the language writes them in (Bengali and Burmese digits included).
 const numbers = (v) => (String(v).replace(/[০-৯]/g, (d) => '০১২৩৪৫৬৭৮৯'.indexOf(d)).replace(/[၀-၉]/g, (d) => '၀၁၂၃၄၅၆၇၈၉'.indexOf(d))

@@ -399,3 +399,17 @@ html[lang="ta"] h1{font-size:clamp(26px,6.4vw,46px)}
 img{-webkit-user-drag:none;-webkit-touch-callout:none}
 .footer-copy{flex-basis:100%;margin:6px 0 0;font-size:10px;line-height:1.55;color:var(--muted)}
 html:is([lang="my"],[lang="bn"],[lang="ta"]) .footer-copy{font-size:10.5px;line-height:1.65}
+
+/* Sports carnival: partner marks, directions and recurring sports calendar. */
+.carnival-logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:stretch;margin-top:16px}
+.carnival-logos a{display:flex;min-height:106px;align-items:center;justify-content:center;padding:14px;border:1px solid rgba(44,32,21,.15);border-radius:12px;background:white}
+.carnival-logos img{width:auto;max-width:100%;height:auto;max-height:72px;object-fit:contain}
+.carnival-route{display:grid;grid-template-columns:minmax(0,1fr) 60px minmax(0,1fr);gap:10px;align-items:center;margin:14px 0;padding:16px;background:var(--warm);border-radius:14px}
+.route-connector{height:5px;position:relative;border-radius:8px;background:#c7a58a}
+.route-connector span{display:block;width:12px;height:12px;border-radius:50%;background:var(--terra-d);position:absolute;top:-3.5px;left:0;animation:carnival-walk 2.8s ease-in-out infinite}
+@keyframes carnival-walk{0%,15%{left:0}80%,100%{left:calc(100% - 12px)}}
+.sports-dates{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px}
+.sports-dates li{background:white;border:1px solid rgba(44,32,21,.15);border-radius:8px;padding:10px 12px;font-weight:600;font-size:.9rem}
+@media(max-width:600px){.carnival-logos{grid-template-columns:repeat(2,minmax(0,1fr))}.carnival-route{grid-template-columns:1fr}.route-connector{height:30px;width:5px;margin:0 14px}.route-connector span{top:0;left:-3.5px;animation:carnival-walk-vertical 2.8s ease-in-out infinite}}
+@keyframes carnival-walk-vertical{0%,15%{top:0}80%,100%{top:calc(100% - 12px)}}
+@media(prefers-reduced-motion:reduce){.route-connector span{animation:none!important}}
