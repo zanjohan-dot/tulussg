@@ -518,7 +518,9 @@
   "form.failTitle": "6602ae42fdd5",
   "form.failText": "74f28963bd7f",
   "form.close": "7d9eb7acb13e",
-  "fab.start": "09d37c7e0dc6"
+  "fab.start": "09d37c7e0dc6",
+  "promo.upcoming": "bf584f968f98",
+  "promo.details": "791f95789f05"
  },
  "assets/i18n/domestic-workers.js": {
   "meta.title": "a3c06134a8b0",

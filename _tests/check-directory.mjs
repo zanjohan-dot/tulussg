@@ -94,6 +94,9 @@ function ordered(files, expected) { return expected.every((name, i) => files.inc
 for (const lang of ['en','id','tl','my','bn','ta','zh']) {
   const prefix = lang === 'en' ? '' : lang + '/';
   const home = read(prefix + 'index.html');
+  const heroStart = home.indexOf('id="s0"');
+  const hero = home.slice(heroStart, home.indexOf('</section>', heroStart));
+  check(lang + ': homepage features upcoming sports carnival, not completed story campaigns', hero.includes('data-feature-campaign="sports-carnival"') && !hero.includes('share-your-story') && hero.includes('act.feat.time') && hero.includes('act.feat.notice'));
   const homeBlock = home.slice(home.indexOf('data-i18n="people.partners"'), home.indexOf('data-i18n="people.collaborators"'));
   check(lang + ': homepage partner mark precedence', ordered(logoFiles(homeBlock), partnerOrder));
   const event = read('campaigns/sports-carnival/' + prefix + 'index.html');
