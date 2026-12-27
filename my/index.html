@@ -865,6 +865,17 @@ html:is([lang="my"],[lang="bn"],[lang="ta"],[lang="zh-Hans"]) .feat-t{font-famil
 #s2 .feat-directions a:hover,#s2 .feat-directions a:focus-visible{border-color:var(--terra);outline-color:var(--terra)}
 #s2.active{overflow-y:auto;overscroll-behavior:contain;align-items:safe center}
 @media(max-width:768px){#s2 .feat-address,#s2 .feat-notice{font-size:11px}#s2 .feat-directions a{padding:6px 8px;font-size:11px}#s2 .feat-directions a small{font-size:10px}#s2 .feat-directions{margin-top:6px}#s2 .feat-notice{margin-top:6px}}
+
+/* Keep all eight partner/collaborator marks visible and away from the slide controls. */
+#s1 .logos .logo-slot img{object-fit:contain;max-width:130px}
+#s1 .logos .logo-slot{flex-shrink:0;justify-content:center}
+@media(max-width:768px){
+  #s1.active{overflow-y:auto;overscroll-behavior:contain;align-items:flex-start;padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+  #s1>.s-inner{margin-top:auto;margin-bottom:auto}
+  #s1 .people-grid .why-item.span2{grid-column:1/-1}
+  #s1 .logos{flex-wrap:wrap;gap:6px}
+  #s1 .logos .logo-slot img{height:27px;width:auto;max-width:112px}
+}
 </style>
 <link href="/campaigns/shared/lang-info.css" rel="stylesheet"/>
 </head>
@@ -1071,7 +1082,7 @@ html:is([lang="my"],[lang="bn"],[lang="ta"],[lang="zh-Hans"]) .feat-t{font-famil
 </a>
 <div class="why-item span2">
 <div class="why-item-num" data-i18n="people.partners">မိတ်ဖက်များ</div>
-<div class="logos logo-list"><a class="logo-slot logo-img" href="https://digi-architect.studio" rel="noopener" target="_blank" title="The Digital Systems Architect website"><img alt="The Digital Systems Architect" height="120" src="/assets/partners/dsa-logo.png" width="91"/></a><a class="logo-slot logo-img" href="https://www.24asia.org/" rel="noopener" target="_blank" title="24asia website"><img alt="24asia" height="108" src="/assets/partners/24asia-logo.png" width="92"/></a></div>
+<div class="logos logo-list"><a class="logo-slot logo-img" href="https://digi-architect.studio" rel="noopener" target="_blank" title="The Digital Systems Architect website"><img alt="The Digital Systems Architect" height="120" src="/assets/partners/dsa-logo.png" width="91"/></a><a class="logo-slot logo-img" href="https://www.24asia.org/" rel="noopener" target="_blank" title="24asia website"><img alt="24asia" height="108" src="/assets/partners/24asia-logo.png" width="92"/></a><a class="logo-slot logo-img" href="https://www.dasl.com.sg/" target="_blank" rel="noopener" title="DASL website"><img src="https://www.dasl.com.sg/wp-content/uploads/2022/05/dasl-logo-500x115-01.png" width="500" height="115" alt="DASL"></a><a class="logo-slot logo-img" href="https://www.sgpo.gov.sg/sgpf/" target="_blank" rel="noopener" title="SG Partnerships Fund"><img src="/assets/partners/sgpf-logo.png" width="90" height="77" alt="SG Partnerships Fund"></a></div>
 </div>
 <div class="why-item span2">
 <div class="why-item-num" data-i18n="people.collaborators">ပူးပေါင်းဆောင်ရွက်သူများ</div>
