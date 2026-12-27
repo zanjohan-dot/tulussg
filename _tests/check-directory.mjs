@@ -88,7 +88,7 @@ check('home date tile corrected', read('index.html').includes('<span class="cal-
 
 // ---- Partner-logo precedence (Zan, 27 Dec 2026): DSA > SGPF > DASL > 24Asia.
 // Partners and collaborators are distinct groups; the event's TulusSG host mark is separate.
-const partnerOrder = ['dsa-logo.png', 'sgpf-logo-transparent.png', 'dasl-logo.png', '24asia-logo.png'];
+const partnerOrder = ['dsa-logo.png', 'sgpf-logo-transparent.png', 'dasl-logo.png', 'oka-logo.jpg', '24asia-logo.png'];
 function logoFiles(block) { return [...block.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)].map(m => m[1].split('/').pop()); }
 function ordered(files, expected) { return expected.every((name, i) => files.includes(name) && (i === 0 || files.indexOf(name) > files.indexOf(expected[i - 1]))); }
 for (const lang of ['en','id','tl','my','bn','ta','zh']) {

@@ -403,9 +403,9 @@ html:is([lang="my"],[lang="bn"],[lang="ta"]) .footer-copy{font-size:10.5px;line-
 /* Sports carnival: partner marks, directions and recurring sports calendar. */
 .carnival-organiser{display:flex;align-items:center;gap:16px;margin-bottom:24px}
 .carnival-organiser h2{margin:0}
-.carnival-affiliation-groups{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;align-items:start}
+.carnival-affiliation-groups{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,2fr);gap:24px;align-items:start}
 .carnival-affiliation-groups h2{margin:0}
-.carnival-partners .carnival-logos{grid-template-columns:repeat(3,minmax(0,1fr))}
+.carnival-partners .carnival-logos{grid-template-columns:repeat(4,minmax(0,1fr))}
 .carnival-collaborators .carnival-logos{grid-template-columns:repeat(2,minmax(0,1fr))}
 .carnival-host-logo{display:flex;align-items:center;justify-content:center;background:white;border:1px solid rgba(44,32,21,.15);border-radius:12px;padding:7px;flex-shrink:0}
 .carnival-host-logo img{height:40px;width:auto;display:block;object-fit:contain}
