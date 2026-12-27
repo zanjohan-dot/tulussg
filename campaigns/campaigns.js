@@ -68,13 +68,13 @@ window.TULUS_CAMPAIGNS = [
   },
   {
     slug: 'sports-carnival',
-    // COMING SOON (Zan, 16 Oct 2026): date Sunday 10 Jan 2027 confirmed; venue, time, audience and registration not yet.
+    // COMING SOON (Zan, 16 Oct 2026): date Sunday 17 Jan 2027, 10am–12pm, OKA; registration coming soon.
     // form: false = information page only. When registration is ready: build the form, then status/opensAt/closesAt.
     category: 'sports',
     audience: [],
     status: 'coming-soon',
     form: false,
-    eventDate: '2027-01-10',
+    eventDate: '2027-01-17',
     order: 3,
     image: '/campaigns/sports-carnival/card-640.jpg',
     imageFocus: '50% 50%',
