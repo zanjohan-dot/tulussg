@@ -873,6 +873,12 @@ html:is([lang="my"],[lang="bn"],[lang="ta"],[lang="zh-Hans"]) .feat-t{font-famil
   #s1 .logos{flex-wrap:wrap;gap:6px}
   #s1 .logos .logo-slot img{height:27px;width:auto;max-width:112px}
 }
+
+/* Partner logos retain their original marks, with consistent white tile backgrounds. */
+#s1 .logos .logo-slot.logo-img{background:#fff;padding:5px 7px}
+#s1 .logos .logo-slot img[src$="/dasl-logo.png"]{height:auto;width:120px;max-width:100%;object-fit:contain;display:block}
+#s1 .logos .logo-slot img[src$="/sgpf-logo-transparent.png"]{height:34px;width:auto;object-fit:contain}
+@media(max-width:768px){#s1 .logos .logo-slot.logo-img{padding:4px 6px}#s1 .logos .logo-slot img[src$="/dasl-logo.png"]{width:108px}#s1 .logos .logo-slot img[src$="/sgpf-logo-transparent.png"]{height:30px}}
 </style>
 <link rel="stylesheet" href="/campaigns/shared/lang-info.css">
 </head>
@@ -1092,7 +1098,7 @@ html:is([lang="my"],[lang="bn"],[lang="ta"],[lang="zh-Hans"]) .feat-t{font-famil
           </a>
           <div class="why-item span2">
             <div class="why-item-num" data-i18n="people.partners">Partners</div>
-            <div class="logos logo-list"><a class="logo-slot logo-img" href="https://digi-architect.studio" target="_blank" rel="noopener" title="The Digital Systems Architect website"><img src="assets/partners/dsa-logo.png" width="91" height="120" alt="The Digital Systems Architect"></a><a class="logo-slot logo-img" href="https://www.24asia.org/" target="_blank" rel="noopener" title="24asia website"><img src="assets/partners/24asia-logo.png" width="92" height="108" alt="24asia"></a><a class="logo-slot logo-img" href="https://www.dasl.com.sg/" target="_blank" rel="noopener" title="DASL website"><img src="https://www.dasl.com.sg/wp-content/uploads/2022/05/dasl-logo-500x115-01.png" width="500" height="115" alt="DASL"></a><a class="logo-slot logo-img" href="https://www.sgpo.gov.sg/sgpf/" target="_blank" rel="noopener" title="SG Partnerships Fund"><img src="/assets/partners/sgpf-logo.png" width="90" height="77" alt="SG Partnerships Fund"></a></div>
+            <div class="logos logo-list"><a class="logo-slot logo-img" href="https://digi-architect.studio" target="_blank" rel="noopener" title="The Digital Systems Architect website"><img src="assets/partners/dsa-logo.png" width="91" height="120" alt="The Digital Systems Architect"></a><a class="logo-slot logo-img" href="https://www.24asia.org/" target="_blank" rel="noopener" title="24asia website"><img src="assets/partners/24asia-logo.png" width="92" height="108" alt="24asia"></a><a class="logo-slot logo-img" href="https://www.dasl.com.sg/" target="_blank" rel="noopener" title="DASL website"><img src="/assets/partners/dasl-logo.png" width="500" height="115" alt="DASL"></a><a class="logo-slot logo-img" href="https://www.sgpo.gov.sg/sgpf/" target="_blank" rel="noopener" title="SG Partnerships Fund"><img src="/assets/partners/sgpf-logo-transparent.png" width="241" height="224" alt="SG Partnerships Fund"></a></div>
           </div>
           <div class="why-item span2">
             <div class="why-item-num" data-i18n="people.collaborators">Collaborators</div>
