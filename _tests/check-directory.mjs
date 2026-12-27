@@ -86,6 +86,22 @@ check('no duplicate recurring dates', new Set(W.TULUS_SPORTS_SESSIONS.map(s => s
 check('no monthly date grid on hub', !html.includes('class="sports-dates"'));
 check('home date tile corrected', read('index.html').includes('<span class="cal-day">17</span>'));
 
+// ---- Partner-logo precedence (Zan, 27 Dec 2026): DSA > SGPF > DASL > 24Asia > other collaborators.
+// Only list partners applicable to the page; the event's TulusSG host mark is outside this sequence.
+const partnerOrder = ['dsa-logo.png', 'sgpf-logo-transparent.png', 'dasl-logo.png', '24asia-logo.png'];
+function logoFiles(block) { return [...block.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)].map(m => m[1].split('/').pop()); }
+function ordered(files, expected) { return expected.every((name, i) => files.includes(name) && (i === 0 || files.indexOf(name) > files.indexOf(expected[i - 1]))); }
+for (const lang of ['en','id','tl','my','bn','ta','zh']) {
+  const prefix = lang === 'en' ? '' : lang + '/';
+  const home = read(prefix + 'index.html');
+  const homeBlock = home.slice(home.indexOf('data-i18n="people.partners"'), home.indexOf('data-i18n="people.collaborators"'));
+  check(lang + ': homepage partner mark precedence', ordered(logoFiles(homeBlock), partnerOrder));
+  const event = read('campaigns/sports-carnival/' + prefix + 'index.html');
+  const i = event.indexOf('<div class="carnival-logos">');
+  const eventFiles = logoFiles(event.slice(i,event.indexOf('</div>',i)));
+  check(lang + ': carnival collaborator mark precedence', ordered(eventFiles, [...partnerOrder.slice(1), 'kahtel.png']) && !eventFiles.includes('tulussg-logo-192.png'));
+}
+
 // ---- 3. date names
 for (const l of ['en', 'id', 'tl', 'my']) {
   check(`${l}: 12 month names`, ctx.dict[l]['date.months'].split(',').length === 12);
