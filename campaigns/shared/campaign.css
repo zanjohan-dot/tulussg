@@ -419,3 +419,8 @@ html:is([lang="my"],[lang="bn"],[lang="ta"]) .footer-copy{font-size:10.5px;line-
 .route-option>span:last-child{color:var(--terra-d);font-size:1.3rem}
 .route-option:hover{background:var(--warm)}
 @media(max-width:600px){.carnival-affiliation-groups{grid-template-columns:1fr;gap:24px}.carnival-partners .carnival-logos{grid-template-columns:repeat(4,minmax(0,1fr))}.carnival-partners .carnival-logos a{grid-column:span 2}.carnival-partners .carnival-logos a:last-child:nth-child(odd){grid-column:2 / span 2}.carnival-collaborators .carnival-logos{grid-template-columns:repeat(2,minmax(0,1fr))}.carnival-route-options{grid-template-columns:1fr}}
+
+/* Venue map: scope the layout to the Sports Carnival directions section. */
+.carnival-map{grid-column:1/-1;width:100%;min-width:0;margin:12px 0 18px}
+.carnival-map p{margin:0 0 12px}
+.carnival-map-frame{display:block;width:100%;height:clamp(260px,45vw,420px);border:0;border-radius:12px;background:var(--warm)}
