@@ -5,7 +5,7 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../.
 const [,, page] = process.argv;                      // e.g. "campaigns/share-your-story/index.html"
 const html = fs.readFileSync(path.join(root, page), 'utf8');
 const dir = path.dirname('/' + page);
-const srcs = [...html.matchAll(/<script src="([^"]+)"/g)].map(m => m[1]);
+const srcs = [...html.matchAll(/<script src="([^"]+)"/g)].map(m => m[1].split('?')[0]);
 const dicts = [];
 const ctx = { window: {}, document: { documentElement: {}, addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, readyState: 'loading' }, console };
 ctx.window.TulusI18n = { register: d => dicts.push(d) }; ctx.TulusI18n = ctx.window.TulusI18n;
