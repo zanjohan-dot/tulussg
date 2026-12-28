@@ -92,6 +92,8 @@ const KEEP_LATIN = new Set(['TulusSG', 'Share', 'Your', 'Story', 'WhatsApp', 'Fa
   'Bengali', 'Tamil', 'Thai', 'Burmese', 'Chinese', 'Indonesian', 'yourname', 'SG', 'PDPA', 'DRUMS', 'UP', 'Menu',
   // loanwords Burmese readers use as they appear in the apps
   'Channel', 'follow', 'Follow', 'mailing', 'list',
+  // clock times say AM or PM in every language (Zan, 28 Dec 2026)
+  'AM', 'PM',
   // main website: names, brands and sports kept in Latin script
   'Johan', 'Vijaikumar', 'Rangabashayam', 'Vijai', 'Zulkarnaen', 'Abdullah', 'Zul', 'SportSG', 'LinkedIn', 'Piloxing', 'Kahtel', 'Media', 'Outsidein',
   'Motion', 'Facilitators', 'Project', 'Affirmative', 'People', 'asia', 'Floorball', 'Pickleball', 'Netball', 'floorball',
