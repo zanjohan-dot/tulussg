@@ -359,6 +359,8 @@
   "banner.alt": "7caf63d203c0",
   "banner.note": "66c88be056ec",
   "partners.title": "5dab502bfba3",
+  "collaborators.title": "439c0bddcded",
+  "organiser.title": "aa1c556724ff",
   "directions.title": "5f0f4299958e",
   "directions.p": "c2189c509731",
   "directions.cta": "559da9801de1",
@@ -366,13 +368,12 @@
   "monthly.p": "858e75732e96",
   "monthly.dates": "e0b46f1a006b",
   "facts.timeFull": "1bcc0156b252",
+  "facts.arrival": "c7fde07a5af7",
   "facts.venueFull": "3df153ad57c6",
   "facts.registrationFull": "71fd7c54484f",
   "directions.sheltered": "736a1ad78371",
   "directions.walk": "13e03decb5ef",
-  "monthly.calendar": "ed2b87b1cc44",
-  "collaborators.title": "439c0bddcded",
-  "organiser.title": "aa1c556724ff"
+  "monthly.calendar": "ed2b87b1cc44"
  },
  "assets/i18n/site.js": {
   "site.home": "aef1479beb6f",
@@ -456,6 +457,8 @@
   "act.feat.sheltered": "736a1ad78371",
   "act.feat.walk": "13e03decb5ef",
   "act.feat.title": "699092e611af",
+  "promo.upcoming": "bf584f968f98",
+  "promo.details": "791f95789f05",
   "act.note2": "37f32b60c717",
   "home.sections": "9bae918add9a",
   "home.swipeHint": "d5b6f5da0381",
@@ -518,9 +521,7 @@
   "form.failTitle": "6602ae42fdd5",
   "form.failText": "74f28963bd7f",
   "form.close": "7d9eb7acb13e",
-  "fab.start": "09d37c7e0dc6",
-  "promo.upcoming": "bf584f968f98",
-  "promo.details": "791f95789f05"
+  "fab.start": "09d37c7e0dc6"
  },
  "assets/i18n/domestic-workers.js": {
   "meta.title": "a3c06134a8b0",
