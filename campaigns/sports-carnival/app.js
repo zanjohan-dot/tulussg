@@ -30,7 +30,9 @@
         facts.setAttribute('data-i18n', 'reg.walk');
         set('#notice-title', 'reg.' + s + '.title');
         places.setAttribute('data-i18n', 'reg.' + s + '.p');
-        walk.hidden = true; a.hidden = true; a.style.display = 'none';
+        walk.hidden = true;
+        if (r.state === 'open') a.setAttribute('data-i18n', 'reg.head'); // 17 January can still be booked
+        else { a.hidden = true; a.style.display = 'none'; }
         [].forEach.call(document.querySelectorAll('.facts [data-i18n],.notice [data-i18n]'), function (el) { el.textContent = TulusI18n.t(el.getAttribute('data-i18n')); });
       }).catch(function () {});
   }
