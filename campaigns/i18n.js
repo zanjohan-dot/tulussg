@@ -66,7 +66,7 @@ TulusI18n.register({
     "pickleball.title": "Introduction to Pickleball",
     "pickleball.time": "10am–11:30am · with Vijai · OKA · Maximum 20 people",
     "drums.title": "Drums-Up",
-    "drums.time": "11:30am–12:30pm · OKA · Maximum 40 people",
+    "drums.time": "11:30am–12:30pm · OKA · Maximum 40 people · Open to everyone",
     "carnival.time": "9am–6pm · OKA",
   },
 
@@ -125,7 +125,7 @@ TulusI18n.register({
     "pickleball.title": "Pengenalan Pickleball",
     "pickleball.time": "10 AM–11:30 AM · bersama Vijai · OKA · Maksimal 20 orang",
     "drums.title": "Drums-Up",
-    "drums.time": "11:30 AM–12:30 PM · OKA · Maksimal 40 orang",
+    "drums.time": "11:30 AM–12:30 PM · OKA · Maksimal 40 orang · Terbuka untuk semua",
     "carnival.time": "9 AM–6 PM · OKA",
   },
 
@@ -184,7 +184,7 @@ TulusI18n.register({
     "pickleball.title": "Introduksyon sa Pickleball",
     "pickleball.time": "10am–11:30am · kasama si Vijai · OKA · Hanggang 20 tao",
     "drums.title": "Drums-Up",
-    "drums.time": "11:30am–12:30pm · OKA · Hanggang 40 tao",
+    "drums.time": "11:30am–12:30pm · OKA · Hanggang 40 tao · Bukas para sa lahat",
     "carnival.time": "9am–6pm · OKA",
   },
 
@@ -243,7 +243,7 @@ TulusI18n.register({
     "pickleball.title": "ပစ်ကယ်ဘော မိတ်ဆက်",
     "pickleball.time": "10 AM မှ 11:30 AM · Vijai နှင့်အတူ · OKA · အများဆုံး လူ 20 ဦး",
     "drums.title": "Drums-Up",
-    "drums.time": "11:30 AM မှ 12:30 PM · OKA · အများဆုံး လူ 40 ဦး",
+    "drums.time": "11:30 AM မှ 12:30 PM · OKA · အများဆုံး လူ 40 ဦး · လူတိုင်း ပါဝင်နိုင်ပါသည်",
     "carnival.time": "9 AM မှ 6 PM · OKA",
   },
   // Bengali: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
@@ -302,7 +302,7 @@ TulusI18n.register({
     "pickleball.title": "পিকলবল পরিচিতি",
     "pickleball.time": "১০ AM–১১:৩০ AM · Vijai-এর সঙ্গে · OKA · সর্বোচ্চ ২০ জন",
     "drums.title": "Drums-Up",
-    "drums.time": "১১:৩০ AM–১২:৩০ PM · OKA · সর্বোচ্চ ৪০ জন",
+    "drums.time": "১১:৩০ AM–১২:৩০ PM · OKA · সর্বোচ্চ ৪০ জন · সবার জন্য খোলা",
     "carnival.time": "৯ AM–৬ PM · OKA",
   },
   // Tamil: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
@@ -361,7 +361,7 @@ TulusI18n.register({
     "pickleball.title": "பிக்கிள்பால் அறிமுகம்",
     "pickleball.time": "10 AM முதல் 11:30 AM · Vijai உடன் · OKA · அதிகபட்சம் 20 பேர்",
     "drums.title": "Drums-Up",
-    "drums.time": "11:30 AM முதல் 12:30 PM · OKA · அதிகபட்சம் 40 பேர்",
+    "drums.time": "11:30 AM முதல் 12:30 PM · OKA · அதிகபட்சம் 40 பேர் · அனைவரும் பங்கேற்கலாம்",
     "carnival.time": "9 AM முதல் 6 PM · OKA",
   },
   // Simplified Chinese: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
@@ -420,7 +420,7 @@ TulusI18n.register({
     "pickleball.title": "匹克球入门",
     "pickleball.time": "10 AM 至 11:30 AM · 由 Vijai 带领 · OKA · 最多 20 人",
     "drums.title": "Drums-Up",
-    "drums.time": "11:30 AM 至 12:30 PM · OKA · 最多 40 人",
+    "drums.time": "11:30 AM 至 12:30 PM · OKA · 最多 40 人 · 人人都可参加",
     "carnival.time": "9 AM 至 6 PM · OKA",
   },
 });
