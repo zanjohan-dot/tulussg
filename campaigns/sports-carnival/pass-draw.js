@@ -56,13 +56,13 @@
     canvas.height = Math.ceil(head + 30 + box + 10 + bodyH + 60);
 
     g.fillStyle = '#FFFFFF'; g.fillRect(0, 0, W, canvas.height);
-    g.fillStyle = '#9A4820'; g.fillRect(0, 0, W, head);
+    g.fillStyle = '#9A4820'; g.fillRect(0, head - 8, W, 8); // the logo is made for a white ground: no box, only a line below
     var x = PAD;
-    if (o.logo) { g.fillStyle = '#FFFFFF'; g.fillRect(PAD, 35, 160, 160); g.drawImage(o.logo, PAD + 6, 38, 148, 154); x = PAD + 190; }
-    g.fillStyle = '#FFFFFF'; g.textAlign = 'left'; g.textBaseline = 'middle';
-    [[o.event, 700, 46, 96], [o.title, 400, 36, 156]].forEach(function (r) {
+    if (o.logo) { g.drawImage(o.logo, PAD, 26, 163, 170); x = PAD + 195; }
+    g.textAlign = 'left'; g.textBaseline = 'middle';
+    [[o.event, 700, 48, 86, '#2C2015'], [o.title, 600, 36, 146, '#9A4820']].forEach(function (r) {
       var s = r[2]; do { g.font = r[1] + ' ' + s + 'px ' + FONT; s -= 2; } while (g.measureText(r[0]).width > W - PAD - x && s > 18);
-      g.fillText(r[0], x, r[3]);
+      g.fillStyle = r[4]; g.fillText(r[0], x, r[3]);
     });
     var left = Math.round((W - box) / 2), top = head + 30;
     g.fillStyle = '#000000';
