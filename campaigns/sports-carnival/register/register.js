@@ -7,8 +7,8 @@
   'use strict';
   var t = TulusI18n.t, $ = function (id) { return document.getElementById(id); };
   var api = (window.CARNIVAL_CONFIG || {}).api, DRAFT = 'tulus.carnival.draft', DONE = 'tulus.carnival.done';
-  var form = $('reg-form'), FIELDS = ['category', 'name', 'phone', 'nationality', 'robot', 'human', 'consent'];
-  var challenge = null, site = '', widget = null, robotToken = '', robotLang = '', state = 'loading', errors = {}, note = '', sending = false, done = null, requestId = newId();
+  var form = $('reg-form'), EVENTS = ['carnival', 'pickleball', 'drums'], SHORT = { carnival: 'c', pickleball: 'p', drums: 'd' }, FIELDS = ['category', 'events', 'name', 'phone', 'nationality', 'robot', 'human', 'consent'];
+  var challenge = null, site = '', widget = null, robotToken = '', robotLang = '', state = 'loading', states = {}, dup = [], errors = {}, note = '', sending = false, done = null, requestId = newId();
 
   function newId() {
     if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
@@ -66,9 +66,19 @@
   }
 
   function category() { var c = form.querySelector('[name=category]:checked'); return c ? c.value : ''; }
+  // Why an event cannot be chosen now, or ''. At the Carnival employers do not use a place, so 'full' does not stop them.
+  function why(k) {
+    var s = states[k] || 'soon', cat = category();
+    if (k !== 'carnival' && cat === 'employer') return 'mdw';
+    return s === 'open' || (s === 'full' && k === 'carnival' && cat === 'employer') ? '' : s;
+  }
+  function chosen() { return EVENTS.filter(function (k) { return $('ev-' + k).checked; }); }
+  function eventName(k) { return t('reg.d.' + k); }
+  function passUrl(d) { var s = (d.events || ['carnival']).map(function (k) { return SHORT[k]; }).join(''); return '?lang=' + TulusI18n.lang() + (s === 'c' ? '' : '&d=' + s) + '#' + d.reference; }
   function check() {
     var e = {}, p = phone();
     if (!category()) e.category = 'category';
+    if (!chosen().length) e.events = 'events';
     if (!form.name.value.trim()) e.name = 'name';
     if (p.code) e.phone = p.code;
     if (!form.nationality.value) e.nationality = 'nationality';
@@ -78,7 +88,7 @@
   }
   var SHARED = { invalid_phone: 'err.invalid_phone', rate_limited: 'err.rate_limited', too_fast: 'err.too_fast' };
   function msg(code) {
-    var own = 'reg.e.' + code, s = t(SHARED[code] || own);
+    var own = 'reg.e.' + code, s = t(SHARED[code] || own).replace('{events}', dup.map(eventName).join('; '));
     return s === own ? t('err.server') : s; // an unknown code is never shown as it is
   }
 
@@ -101,18 +111,25 @@
     $('reg-done').hidden = mode !== 'done'; form.hidden = mode !== 'form'; $('reg-message').hidden = mode === 'done' || state === 'open';
     if (mode === 'done') {
       $('done-ref').textContent = done.reference;
+      $('done-events').textContent = '';
+      (done.events || ['carnival']).forEach(function (k) { var li = document.createElement('li'); li.textContent = eventName(k); $('done-events').appendChild(li); });
       $('done-next').textContent = t('done.next').replace('{phone}', done.phone);
       $('done-gift').hidden = done.gift !== 'S$5 EZ-Link';
       $('done-wa').hidden = $('done-wa-help').hidden = !done.whatsapp;
-      if (done.whatsapp) $('done-wa').href = 'https://wa.me/' + done.whatsapp.slice(1) + '?text=' + encodeURIComponent(t('done.wa.msg') + '\n' + done.reference + '\n' + 'https://www.tulussg.com/campaigns/sports-carnival/pass/?lang=' + TulusI18n.lang() + '#' + done.reference);
-      $('done-pass').href = '../pass/?lang=' + TulusI18n.lang() + '#' + done.reference;
+      if (done.whatsapp) $('done-wa').href = 'https://wa.me/' + done.whatsapp.slice(1) + '?text=' + encodeURIComponent(t('done.wa.msg') + '\n' + done.reference + '\n' + 'https://www.tulussg.com/campaigns/sports-carnival/pass/' + passUrl(done));
+      $('done-pass').href = '../pass/' + passUrl(done);
       return;
     }
     var M = { loading: ['reg.loading', ''], error: ['reg.e.load', ''], soon: ['notice.title', 'notice.p'], full: ['reg.full.title', 'reg.full.p'], closed: ['reg.closed.title', 'reg.closed.p'] }[state];
-    if (M) { $('reg-message-title').textContent = t(M[0]); $('reg-message-text').textContent = M[1] ? t(M[1]) : ''; }
+    if (M) { $('reg-message-title').textContent = t(M[0]); $('reg-message-text').textContent = M[1] && !(state === 'closed' && Date.now() > Date.parse('2027-01-10T18:00:00+08:00')) ? t(M[1]) : ''; } // walk-ins are only for the Carnival
     $('reg-retry').hidden = state !== 'error';
     $('cat-mdw').disabled = state === 'full';
     if (state === 'full') $('cat-mdw').checked = false;
+    EVENTS.forEach(function (k) {
+      var w = why(k), box = $('ev-' + k), note = $('ev-' + k + '-state');
+      box.disabled = !!w; if (w) box.checked = false;
+      note.hidden = !w; note.textContent = w ? t('reg.opt.' + w) : '';
+    });
     $('robot').hidden = !site; $('sum').hidden = !!site;
     if (challenge) $('human-label').textContent = t('reg.human').replace('{a}', challenge.a).replace('{b}', challenge.b);
     FIELDS.forEach(function (f) {
@@ -123,7 +140,7 @@
     $('reg-submit').disabled = sending; $('reg-submit').textContent = t(sending ? 'form.submitting' : 'reg.submit');
     $('reg-wait').hidden = !sending;
   }
-  function draft() { store(DRAFT, { category: category(), name: form.name.value, phone: form.phone.value, cc: form.phoneCountry.value, nationality: form.nationality.value, consent: form.consent.checked, id: requestId }); }
+  function draft() { store(DRAFT, { category: category(), events: chosen(), name: form.name.value, phone: form.phone.value, cc: form.phoneCountry.value, nationality: form.nationality.value, consent: form.consent.checked, id: requestId }); }
   function focusFirst() {
     for (var i = 0; i < FIELDS.length; i++) if (errors[FIELDS[i]]) { var el = form.querySelector('[name=' + FIELDS[i] + ']:not(:disabled)') || $(FIELDS[i]); el.focus({ preventScroll: true }); el.closest('.field,fieldset').scrollIntoView({ block: 'center' }); return; }
   }
@@ -133,7 +150,7 @@
     state = 'loading'; render();
     call({ action: 'status' }).then(function (r) {
       if (!r.ok) throw Error(r.code);
-      challenge = r.challenge; site = r.turnstile || ''; state = r.state; $('reg-test').hidden = !r.test; render(); robot();
+      challenge = r.challenge; site = r.turnstile || ''; state = r.state; states = r.events || {}; keep.forEach(function (k) { $('ev-' + k).checked = true; }); keep = []; $('reg-test').hidden = !r.test; render(); robot();
     }).catch(function () { state = 'error'; render(); });
   }
 
@@ -150,21 +167,23 @@
     errors = check(); note = '';
     if (Object.keys(errors).length) { note = 'check'; render(); focusFirst(); return; }
     var p = phone().value; sending = true; draft(); render();
-    send({ action: 'register', category: category(), name: form.name.value, phone: p, nationality: form.nationality.value, language: TulusI18n.lang(),
+    send({ action: 'register', events: chosen(), category: category(), name: form.name.value, phone: p, nationality: form.nationality.value, language: TulusI18n.lang(),
       consent: form.consent.checked, requestId: requestId, website: form.website.value, human: site ? { turnstile: robotToken } : { token: challenge.token, answer: form.human.value } }).then(function (r) {
       sending = false;
       if (r.ok) {
-        done = { reference: r.reference, gift: r.gift, phone: p, whatsapp: r.whatsapp };
+        done = { reference: r.reference, gift: r.gift, events: r.events, phone: p, whatsapp: r.whatsapp };
         store(DONE, done); store(DRAFT, null); render(); $('done-title').focus(); window.scrollTo(0, 0); return;
       }
       if (site) { robotReset(); if (r.field === 'human') { r.field = ''; r.code = 'unsure'; } } // each token works once; the widget renews itself, so ask for one more tap
       if (r.challenge) { challenge = r.challenge; form.human.value = ''; }
       if (r.code === 'full' || r.code === 'closed' || r.code === 'soon') { state = r.code; render(); $('reg-message').scrollIntoView({ block: 'center' }); return; }
+      if (r.events) states = r.events;
+      dup = (r.dup || []).filter(function (k) { return EVENTS.indexOf(k) !== -1; });
       if (r.field && FIELDS.indexOf(r.field) !== -1) { errors[r.field] = r.code; note = 'check'; render(); focusFirst(); return; }
       note = r.code; render();
     }).catch(function () { sending = false; if (site) robotReset(); note = navigator.onLine === false ? 'network' : 'unsure'; render(); });
   });
-  form.addEventListener('input', function (e) { if (errors[e.target.name]) { delete errors[e.target.name]; note = ''; render(); } draft(); });
+  form.addEventListener('input', function (e) { if (e.target.name === 'category') render(); if (errors[e.target.name]) { delete errors[e.target.name]; note = ''; render(); } draft(); });
   $('reg-retry').addEventListener('click', status);
   $('done-another').addEventListener('click', function () {
     store(DONE, null); store(DRAFT, null); done = null; errors = {}; note = ''; requestId = newId(); form.reset(); robotReset(); status(); window.scrollTo(0, 0);
@@ -174,9 +193,10 @@
   TulusI18n.start();
   // A reload (common in WhatsApp's own browser) must not lose the answers or the result.
   done = load(DONE);
-  var d = load(DRAFT);
+  var d = load(DRAFT), keep = [];
   if (d) {
     if (d.category) $('cat-' + d.category).checked = true;
+    keep = d.events || [];
     form.name.value = d.name; form.phone.value = d.phone; form.phoneCountry.value = d.cc; form.nationality.value = d.nationality; form.consent.checked = d.consent; requestId = d.id;
   }
   if (done) render(); else status();

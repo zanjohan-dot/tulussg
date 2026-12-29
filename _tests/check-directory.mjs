@@ -82,9 +82,10 @@ check('closed, no date → Past', W.TULUS_SECTION(fake({ status: 'closed' }), no
 check('information page with status active is never Open', W.TULUS_PUBLIC_STATUS(fake({ status: 'active', form: false, eventDate: '2027-02-01' }), now) === 'coming-soon');
 
 // ---- recurring sessions belong only to calendar; no duplicate January carnival.
-check('pickleball on 17 January, then 11 recurring sessions', W.TULUS_SPORTS_SESSIONS.length === 12 && W.TULUS_SPORTS_SESSIONS[0].date === '2027-01-17' && W.TULUS_SPORTS_SESSIONS[0].titleKey === 'pickleball.title' && W.TULUS_SPORTS_SESSIONS[0].time === '10:00–11:30');
-check('all recurring sessions occur on third Sunday and at 10:00–12:00', W.TULUS_SPORTS_SESSIONS.every(s => { const d = new Date(s.date + 'T00:00:00Z'); return d.getUTCDay() === 0 && d.getUTCDate() >= 15 && d.getUTCDate() <= 21 && s.time === (s.titleKey ? '10:00–11:30' : '10:00–12:00') && s.location === 'OKA'; }));
-check('no duplicate recurring dates', new Set(W.TULUS_SPORTS_SESSIONS.map(s => s.date)).size === 12 && !W.TULUS_SPORTS_SESSIONS.some(s => s.date === find('sports-carnival').eventDate));
+const S = W.TULUS_SPORTS_SESSIONS, drums = S.filter(s => s.titleKey === 'drums.title');
+check('17 January: pickleball 10:00–11:30, then Drums-Up', S[0].date === '2027-01-17' && S[0].titleKey === 'pickleball.title' && S[0].time === '10:00–11:30' && S[0].places === 20 && S[1].date === '2027-01-17' && S[1].titleKey === 'drums.title');
+check('Drums-Up: the 12 dates of the owner\'s line-up, 11:30–12:30, 40 places', drums.map(s => s.date.slice(5)).join() === '01-17,02-21,03-21,04-18,05-16,06-27,07-25,08-15,09-19,10-17,11-21,12-19' && drums.every(s => s.time === '11:30–12:30' && s.places === 40 && s.location === 'OKA' && new Date(s.date + 'T00:00:00Z').getUTCDay() === 0));
+check('calendar does not repeat the carnival', S.length === 13 && !S.some(s => s.date === find('sports-carnival').eventDate));
 check('no monthly date grid on hub', !html.includes('class="sports-dates"'));
 check('home date tile corrected', read('index.html').includes('<span class="cal-day">10</span>'));
 
