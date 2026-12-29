@@ -86,13 +86,12 @@ window.TULUS_CAMPAIGNS = [
   },
 ];
 
-// Calendar-only dates verified against TulusSG Google Calendar (27 Dec 2026).
-// January's carnival is already a campaign; do not add a duplicate marker.
-window.TULUS_SPORTS_SESSIONS = ["2027-02-21","2027-03-21","2027-04-18","2027-05-16","2027-06-20","2027-07-18","2027-08-15","2027-09-19","2027-10-17","2027-11-21","2027-12-19"].map(function (date) {
-  return { date: date, time: '10:00–12:00', category: 'sports', location: 'OKA' };
-});
-// 17 Jan 2027: Introduction to Pickleball (Zan, 29 Dec 2026, when the carnival moved to 10 Jan). 10:00-11:30 AM, 20 people at most, no gift (the door gift is only for 10 Jan). Calendar only: no page or registration yet.
-window.TULUS_SPORTS_SESSIONS.unshift({ date: '2027-01-17', time: '10:00–11:30', category: 'sports', location: 'OKA', titleKey: 'pickleball.title', detailsKey: 'pickleball.time' });
+// Event line-up from Zan, 29 Dec 2026 (it replaces "every third Sunday, 10am-12pm"). Calendar only: the Carnival is already a
+// campaign above, so it must not be repeated here. 17 January is registered on the Carnival's register/ page.
+window.TULUS_SPORTS_SESSIONS = [{ date: '2027-01-17', time: '10:00–11:30', category: 'sports', location: 'OKA', places: 20, titleKey: 'pickleball.title', detailsKey: 'pickleball.time' }]
+  .concat(['2027-01-17', '2027-02-21', '2027-03-21', '2027-04-18', '2027-05-16', '2027-06-27', '2027-07-25', '2027-08-15', '2027-09-19', '2027-10-17', '2027-11-21', '2027-12-19'].map(function (date) {
+    return { date: date, time: '11:30–12:30', category: 'sports', location: 'OKA', places: 40, titleKey: 'drums.title', detailsKey: 'drums.time' };
+  }));
 
 (function () {
   var DAY = 86400000;
