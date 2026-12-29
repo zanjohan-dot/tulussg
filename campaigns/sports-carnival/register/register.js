@@ -69,8 +69,7 @@
   // Why an event cannot be chosen now, or ''. At the Carnival employers do not use a place, so 'full' does not stop them.
   function why(k) {
     var s = states[k] || 'soon', cat = category();
-    if (k === 'pickleball' && cat && cat !== 'mdw') return 'mdw';
-    if (k === 'carnival' && cat === 'other') return 'carnival';
+    if (k !== 'carnival' && cat === 'employer') return 'mdw';
     return s === 'open' || (s === 'full' && k === 'carnival' && cat === 'employer') ? '' : s;
   }
   function chosen() { return EVENTS.filter(function (k) { return $('ev-' + k).checked; }); }
