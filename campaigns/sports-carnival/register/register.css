@@ -1,0 +1,17 @@
+/* Sports Carnival registration and pass pages: only what campaign.css does not already provide. */
+[hidden]{display:none!important} /* the shared .btn, .notice and .form-card rules would otherwise win over "hidden" */
+.reg-head{padding:20px 0 4px}.reg-head h1{margin:0 0 8px}.reg-head p{margin:0 0 8px}
+.reg-place{line-height:1.5}
+.reg-test{margin:0 0 14px;padding:10px 14px;border-radius:8px;background:#A3261A;color:#fff;font-weight:700;text-align:center}
+#reg-form,#reg-done,#reg-message{max-width:640px;margin:14px auto 40px}
+#robot-box{min-height:65px}
+input.reg-human{max-width:140px}
+.option:has(input:disabled){opacity:.55;cursor:not-allowed}
+[aria-invalid=true]:not([type=radio],[type=checkbox]){border-color:var(--error)!important}
+.reg-wait{margin-top:10px;text-align:center}
+.reg-ref{margin:0 0 18px;font-size:26px;font-weight:700;letter-spacing:.04em;color:var(--terra-d);overflow-wrap:anywhere;user-select:all}
+#done-wa-help{margin:8px 0 18px;white-space:pre-line;overflow-wrap:anywhere}
+#reg-done h2:focus{outline:none}#reg-done .btn+.btn{margin-top:12px}
+.pass{max-width:460px;margin:12px auto 40px;text-align:center}
+.pass canvas{display:block;width:100%;height:auto;margin-bottom:16px;border-radius:14px;box-shadow:0 8px 30px rgba(44,32,21,.16)}
+.pass .btn{width:100%}.pass .help{margin-top:10px}
