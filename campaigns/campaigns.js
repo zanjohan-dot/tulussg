@@ -69,11 +69,11 @@ window.TULUS_CAMPAIGNS = [
   },
   {
     slug: 'sports-carnival',
-    // PAUSED 29 Dec 2026 (Zan) while the details are finalised; to open 30 Dec. Sunday 10 Jan 2027, 9am–6pm, OKA. Registration is on its own page
+    // Sunday 10 Jan 2027, 9am–6pm, OKA. Registration is on its own page
     // (register/, Apps Script "TulusSG Carnival LIVE"), so form stays false. Change closesAt together with the staff console.
     category: 'sports',
     audience: [],
-    status: 'coming-soon', // set back to 'active' when the staff console opens registration
+    status: 'active', // opened 29 Dec 2026 (Zan); the staff console decides whether people can really register
     closesAt: '2027-01-08T23:59:00+08:00',
     form: false,
     registerPage: true,

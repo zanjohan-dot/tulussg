@@ -44,14 +44,14 @@ const expect = [
   // [time, slug, status, section]
   ['2026-10-16T12:00:00', 'share-your-story', 'open', 'upcoming'],
   ['2026-10-16T12:00:00', 'share-your-story-migrant-workers', 'coming-soon', 'upcoming'],
-  ['2026-12-29T14:30:00', 'sports-carnival', 'coming-soon', 'upcoming'],
-  ['2027-01-08T23:58:59', 'sports-carnival', 'coming-soon', 'upcoming'],
-  ['2027-01-08T23:59:00', 'sports-carnival', 'coming-soon', 'upcoming'],
+  ['2026-12-29T14:30:00', 'sports-carnival', 'open', 'upcoming'],
+  ['2027-01-08T23:58:59', 'sports-carnival', 'open', 'upcoming'],
+  ['2027-01-08T23:59:00', 'sports-carnival', 'closed', 'upcoming'],
   ['2026-10-25T23:59:59', 'share-your-story-migrant-workers', 'coming-soon', 'upcoming'],
   ['2026-10-26T00:00:00', 'share-your-story-migrant-workers', 'open', 'upcoming'],
   ['2026-11-26T23:59:59', 'share-your-story-migrant-workers', 'open', 'upcoming'],
   ['2026-11-27T00:00:00', 'share-your-story-migrant-workers', 'completed', 'past'],
-  ['2027-01-10T18:00:00', 'sports-carnival', 'coming-soon', 'upcoming'],
+  ['2027-01-10T18:00:00', 'sports-carnival', 'closed', 'upcoming'],
   ['2027-01-11T00:00:00', 'sports-carnival', 'completed', 'past'],
   // D1 (16 Oct 2026): the domestic workers campaign closes by itself at 16 Nov 00:00 SGT
   ['2026-11-15T23:59:59', 'share-your-story', 'open', 'upcoming'],
@@ -84,7 +84,7 @@ check('information page with status active is never Open', W.TULUS_PUBLIC_STATUS
 // ---- recurring sessions belong only to calendar; no duplicate January carnival.
 const S = W.TULUS_SPORTS_SESSIONS, drums = S.filter(s => s.titleKey === 'drums.title');
 check('17 January: pickleball 10:00–11:30, then Drums-Up', S[0].date === '2027-01-17' && S[0].titleKey === 'pickleball.title' && S[0].time === '10:00–11:30' && S[0].places === 20 && S[1].date === '2027-01-17' && S[1].titleKey === 'drums.title');
-check('Drums-Up: the 12 dates of the owner\'s line-up, 11:30–12:30, 40 places', drums.map(s => s.date.slice(5)).join() === '01-17,02-21,03-21,04-18,05-16,06-27,07-25,08-15,09-19,10-17,11-21,12-19' && drums.every(s => s.time === '11:30–12:30' && s.places === 40 && s.location === 'OKA' && new Date(s.date + 'T00:00:00Z').getUTCDay() === 0));
+check('Drums-Up: the 12 dates of the owner\'s line-up, 11:30–12:30, 40 places', drums.map(s => s.date.slice(5)).join() === '01-17,02-21,03-21,04-18,05-16,06-20,07-18,08-15,09-19,10-17,11-21,12-19' && drums.every(s => s.time === '11:30–12:30' && s.places === 40 && s.location === 'OKA' && new Date(s.date + 'T00:00:00Z').getUTCDay() === 0));
 check('calendar does not repeat the carnival', S.length === 13 && !S.some(s => s.date === find('sports-carnival').eventDate));
 check('no monthly date grid on hub', !html.includes('class="sports-dates"'));
 check('home date tile corrected', read('index.html').includes('<span class="cal-day">10</span>'));
