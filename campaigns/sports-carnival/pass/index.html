@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>TulusSG Sports Carnival | Admission pass</title>
+<meta name="description" content="Admission pass for the TulusSG Sports Carnival.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/share/favicon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/share/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+SC:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/campaigns/shared/campaign.css">
+<link rel="stylesheet" href="/campaigns/shared/lang-info.css">
+<link rel="stylesheet" href="/campaigns/sports-carnival/register/register.css">
+</head>
+<body data-campaign="sports-carnival">
+<div class="wrap">
+  <header class="top">
+    <a class="top-logo" href="/" data-i18n-attr="aria-label:nav.home" aria-label="TulusSG home">
+      <img src="/campaigns/shared/tulussg-logo-192.png" alt="TulusSG" width="184" height="192">
+    </a>
+    <div class="top-right">
+      <div class="lang-wrap">
+        <div class="lang">
+          <label for="lang-select" class="sr-only" data-i18n="nav.language">Language</label>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <select id="lang-select" aria-describedby="lang-note">
+            <option value="en" lang="en">English</option>
+            <option value="id" lang="id">Bahasa Indonesia</option>
+            <option value="tl" lang="fil">Filipino</option>
+            <option value="my" lang="my">မြန်မာဘာသာ</option>
+            <option value="bn" lang="bn">বাংলা</option>
+            <option value="ta" lang="ta">தமிழ்</option>
+            <option value="zh" lang="zh-Hans">简体中文</option>
+          </select>
+        </div>
+        <p class="lang-note" id="lang-note" data-i18n="lang.notice">This page is available in English, Bahasa Indonesia, Filipino, Burmese, Bengali, Tamil and Chinese. Each version is meant to say the same thing. If anything is unclear, or a translation seems wrong, please tell us at admin@tulussg.com.</p>
+      </div>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-text" data-i18n="nav.menu">Menu</span></button>
+    </div>
+  </header>
+  <nav id="site-nav" class="site-nav" data-i18n-attr="aria-label:nav.main" aria-label="Main menu">
+    <ul>
+      <li><a href="/" data-i18n="nav.mission">Mission</a></li>
+      <li><a href="/#people" data-i18n="nav.people">Our People</a></li>
+      <li><a href="/#activities" data-i18n="nav.activities">Activities</a></li>
+      <li><a href="/#get-involved" data-i18n="nav.getInvolved">Get Involved</a></li>
+      <li><a href="/#connect" data-i18n="nav.connect">Connect</a></li>
+      <li><a href="/campaigns/" data-keep-lang data-i18n="nav.campaigns">Campaigns</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="pass" id="pass">
+      <h1 class="sr-only" data-i18n="pass.title">Admission pass</h1>
+      <p class="notice" id="pass-note" role="status" hidden></p>
+      <div id="pass-view" hidden>
+        <canvas id="pass-canvas" role="img" width="1080" height="1500"></canvas>
+        <button class="btn" type="button" id="pass-save" data-i18n="pass.save">Save as picture</button>
+        <p class="help" data-i18n="pass.saveHelp">If saving does not work, take a screenshot.</p>
+        <p><a href="https://maps.app.goo.gl/nqLmqNcFUtjp5STbA" target="_blank" rel="noopener">Google Maps</a> · <a href="/campaigns/sports-carnival/" data-i18n="pass.back">Event details</a></p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <a href="/" data-i18n-attr="aria-label:nav.home" aria-label="TulusSG home"><img src="/campaigns/shared/tulussg-logo-192.png" alt="TulusSG" width="184" height="192"></a>
+    <span><span data-i18n="footer.questions">Questions?</span> <a href="mailto:admin@tulussg.com">admin@tulussg.com</a></span>
+    <a href="/privacy/" data-privacy-link>Privacy Policy</a>
+    <a class="footer-campaigns" href="/campaigns/" data-keep-lang data-i18n="nav.allCampaigns">All campaigns</a>
+    <p class="footer-copy"><span data-i18n="footer.copyright">© 2026 TulusSG. All rights reserved.</span><br><span data-i18n="footer.rights">Website content and original design shall not be reproduced or adapted without prior written permission, except as permitted by law.</span><br><span data-i18n-rich="footer.credit">Digital systems designed and developed by <a href="https://digi-architect.studio" target="_blank" rel="noopener">The Digital Systems Architect</a>.</span></p>
+  </div>
+</footer>
+
+<script src="/campaigns/translations.js"></script>
+<script src="/campaigns/shared/i18n-core.js"></script>
+<script src="/campaigns/shared/i18n-shared.js"></script>
+<script src="/campaigns/sports-carnival/i18n.js"></script>
+<script src="/campaigns/sports-carnival/register/i18n.js"></script>
+<script src="/campaigns/sports-carnival/config.js"></script>
+<script src="/campaigns/shared/site-nav.js"></script>
+<script src="/campaigns/sports-carnival/qrcode.js"></script>
+<script src="/campaigns/sports-carnival/pass-draw.js"></script>
+<script src="/campaigns/sports-carnival/pass/pass.js"></script>
+</body>
+</html>
