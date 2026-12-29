@@ -82,8 +82,8 @@ check('closed, no date → Past', W.TULUS_SECTION(fake({ status: 'closed' }), no
 check('information page with status active is never Open', W.TULUS_PUBLIC_STATUS(fake({ status: 'active', form: false, eventDate: '2027-02-01' }), now) === 'coming-soon');
 
 // ---- recurring sessions belong only to calendar; no duplicate January carnival.
-check('pickleball on 17 January, then 11 recurring sessions', W.TULUS_SPORTS_SESSIONS.length === 12 && W.TULUS_SPORTS_SESSIONS[0].date === '2027-01-17' && W.TULUS_SPORTS_SESSIONS[0].titleKey === 'pickleball.title');
-check('all recurring sessions occur on third Sunday and at 10:00–12:00', W.TULUS_SPORTS_SESSIONS.every(s => { const d = new Date(s.date + 'T00:00:00Z'); return d.getUTCDay() === 0 && d.getUTCDate() >= 15 && d.getUTCDate() <= 21 && s.time === '10:00–12:00' && s.location === 'OKA'; }));
+check('pickleball on 17 January, then 11 recurring sessions', W.TULUS_SPORTS_SESSIONS.length === 12 && W.TULUS_SPORTS_SESSIONS[0].date === '2027-01-17' && W.TULUS_SPORTS_SESSIONS[0].titleKey === 'pickleball.title' && W.TULUS_SPORTS_SESSIONS[0].time === '10:00–11:30');
+check('all recurring sessions occur on third Sunday and at 10:00–12:00', W.TULUS_SPORTS_SESSIONS.every(s => { const d = new Date(s.date + 'T00:00:00Z'); return d.getUTCDay() === 0 && d.getUTCDate() >= 15 && d.getUTCDate() <= 21 && s.time === (s.titleKey ? '10:00–11:30' : '10:00–12:00') && s.location === 'OKA'; }));
 check('no duplicate recurring dates', new Set(W.TULUS_SPORTS_SESSIONS.map(s => s.date)).size === 12 && !W.TULUS_SPORTS_SESSIONS.some(s => s.date === find('sports-carnival').eventDate));
 check('no monthly date grid on hub', !html.includes('class="sports-dates"'));
 check('home date tile corrected', read('index.html').includes('<span class="cal-day">10</span>'));
