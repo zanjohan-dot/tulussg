@@ -90,8 +90,8 @@ window.TULUS_CAMPAIGNS = [
 window.TULUS_SPORTS_SESSIONS = ["2027-02-21","2027-03-21","2027-04-18","2027-05-16","2027-06-20","2027-07-18","2027-08-15","2027-09-19","2027-10-17","2027-11-21","2027-12-19"].map(function (date) {
   return { date: date, time: '10:00–12:00', category: 'sports', location: 'OKA' };
 });
-// 17 Jan 2027: Introduction to Pickleball (Zan, 29 Dec 2026, when the carnival moved to 10 Jan). Calendar only: no page or registration yet.
-window.TULUS_SPORTS_SESSIONS.unshift({ date: '2027-01-17', time: '10:00–12:00', category: 'sports', location: 'OKA', titleKey: 'pickleball.title', detailsKey: 'monthly.time' });
+// 17 Jan 2027: Introduction to Pickleball (Zan, 29 Dec 2026, when the carnival moved to 10 Jan). 10:00-11:30 AM, 20 people at most, no gift (the door gift is only for 10 Jan). Calendar only: no page or registration yet.
+window.TULUS_SPORTS_SESSIONS.unshift({ date: '2027-01-17', time: '10:00–11:30', category: 'sports', location: 'OKA', titleKey: 'pickleball.title', detailsKey: 'pickleball.time' });
 
 (function () {
   var DAY = 86400000;

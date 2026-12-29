@@ -64,6 +64,7 @@ TulusI18n.register({
     "monthly.details": "10am–12pm · OKA · Activity to be announced",
     "monthly.time": "10am–12pm · OKA",
     "pickleball.title": "Introduction to Pickleball",
+    "pickleball.time": "10am–11:30am · OKA · Maximum 20 people",
   },
 
   id: {
@@ -119,6 +120,7 @@ TulusI18n.register({
     "monthly.details": "10 AM–12 PM · OKA · Jenis kegiatan akan diumumkan",
     "monthly.time": "10 AM–12 PM · OKA",
     "pickleball.title": "Pengenalan Pickleball",
+    "pickleball.time": "10 AM–11:30 AM · OKA · Maksimal 20 orang",
   },
 
   tl: {
@@ -174,6 +176,7 @@ TulusI18n.register({
     "monthly.details": "10am–12pm · OKA · Iaanunsyo pa ang aktibidad",
     "monthly.time": "10am–12pm · OKA",
     "pickleball.title": "Introduksyon sa Pickleball",
+    "pickleball.time": "10am–11:30am · OKA · Hanggang 20 tao",
   },
 
   my: {
@@ -229,6 +232,7 @@ TulusI18n.register({
     "monthly.details": "10 AM မှ 12 PM · OKA · လှုပ်ရှားမှုကို နောက်မှ ကြေညာပါမည်။",
     "monthly.time": "10 AM မှ 12 PM · OKA",
     "pickleball.title": "ပစ်ကယ်ဘော မိတ်ဆက်",
+    "pickleball.time": "10 AM မှ 11:30 AM · OKA · အများဆုံး လူ 20 ဦး",
   },
   // Bengali: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
   bn: {
@@ -284,6 +288,7 @@ TulusI18n.register({
     "monthly.details": "১০ AM–১২ PM · OKA · কার্যক্রম পরে জানানো হবে",
     "monthly.time": "১০ AM–১২ PM · OKA",
     "pickleball.title": "পিকলবল পরিচিতি",
+    "pickleball.time": "১০ AM–১১:৩০ AM · OKA · সর্বোচ্চ ২০ জন",
   },
   // Tamil: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
   ta: {
@@ -339,6 +344,7 @@ TulusI18n.register({
     "monthly.details": "10 AM முதல் 12 PM · OKA · நடவடிக்கை பின்னர் அறிவிக்கப்படும்",
     "monthly.time": "10 AM முதல் 12 PM · OKA",
     "pickleball.title": "பிக்கிள்பால் அறிமுகம்",
+    "pickleball.time": "10 AM முதல் 11:30 AM · OKA · அதிகபட்சம் 20 பேர்",
   },
   // Simplified Chinese: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
   zh: {
@@ -394,5 +400,6 @@ TulusI18n.register({
     "monthly.details": "10 AM 至 12 PM · OKA · 活动类型稍后公布",
     "monthly.time": "10 AM 至 12 PM · OKA",
     "pickleball.title": "匹克球入门",
+    "pickleball.time": "10 AM 至 11:30 AM · OKA · 最多 20 人",
   },
 });
