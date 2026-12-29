@@ -81,7 +81,7 @@ window.TULUS_CAMPAIGNS = [
     eventTime: '09:00–18:00',
     detailsKey: 'carnival.time',
     order: 3,
-    image: '/campaigns/sports-carnival/card-640.jpg',
+    image: '/campaigns/sports-carnival/card-640-v2.jpg',
     imageFocus: '50% 50%',
   },
 ];
