@@ -8,5 +8,5 @@
  */
 window.CARNIVAL_CONFIG = {
   api: 'https://script.google.com/macros/s/AKfycbyfNVSW-KJTfZxsThY5AE9lY42RstGmg-DsNhSNjeALX5KzwryznGoJyOWF9J1z9D4/exec', // TulusSG Carnival LIVE
-  open: true
+  open: false
 };

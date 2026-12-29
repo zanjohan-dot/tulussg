@@ -13,7 +13,7 @@ TulusI18n.register({
 
   en: {
     "meta.title": "TulusSG Sports Carnival | Sunday, 10 January 2027",
-    "meta.description": "TulusSG Sports Carnival on Sunday, 10 January 2027, 10am–12pm at Old Kallang Airport (OKA). Online registration is open until 8 January 2027; walk-ins welcome. The first 20 domestic workers to register online get a $5 EZ-Link card. Terms apply.",
+    "meta.description": "TulusSG Sports Carnival on Sunday, 10 January 2027, 9am–6pm at Old Kallang Airport (OKA). Online registration is open until 8 January 2027; walk-ins welcome. The first 20 domestic workers to register online get a $5 EZ-Link card. Terms apply.",
     "hero.tag": "A collaborative event",
     'hero.title': 'TulusSG Sports Carnival',
     'hero.line1': "Pickleball.",
@@ -55,8 +55,8 @@ TulusI18n.register({
     "monthly.title": "Monthly sports activities",
     "monthly.p": "Every third Sunday of the month at OKA, 10am–12pm. The type of activity will be announced later.",
     "monthly.dates": "Upcoming third Sundays",
-    "facts.timeFull": "10am – 12pm",
-    "facts.arrival": "On-site registration opens at 9:30 AM. The event starts at 10:00 AM.",
+    "facts.timeFull": "9am – 6pm",
+    "facts.arrival": "On-site registration opens at 9:00 AM. The event starts at 9:00 AM.",
     "facts.venueFull": "Old Kallang Airport (OKA)",
     "facts.registrationFull": "Registration coming soon. Walk-ins welcome.",
     "directions.sheltered": "Sheltered walking route",
@@ -66,7 +66,7 @@ TulusI18n.register({
 
   id: {
     "meta.title": "TulusSG Sports Carnival | Minggu, 10 Januari 2027",
-    "meta.description": "TulusSG Sports Carnival pada Minggu, 10 Januari 2027, pukul 10 AM–12 PM di Old Kallang Airport (OKA). Pendaftaran online dibuka hingga 8 Januari 2027; peserta yang datang langsung dipersilakan. 20 pekerja rumah tangga pertama yang mendaftar online mendapat kartu EZ-Link senilai $5. Syarat berlaku.",
+    "meta.description": "TulusSG Sports Carnival pada Minggu, 10 Januari 2027, pukul 9 AM–6 PM di Old Kallang Airport (OKA). Pendaftaran online dibuka hingga 8 Januari 2027; peserta yang datang langsung dipersilakan. 20 pekerja rumah tangga pertama yang mendaftar online mendapat kartu EZ-Link senilai $5. Syarat berlaku.",
     "hero.tag": "Acara kolaborasi",
     'hero.title': 'TulusSG Sports Carnival',
     'hero.line1': "Pickleball.",
@@ -108,8 +108,8 @@ TulusI18n.register({
     "monthly.title": "Kegiatan olahraga bulanan",
     "monthly.p": "Setiap Minggu ketiga setiap bulan di OKA, pukul 10 AM–12 PM. Jenis kegiatan akan diumumkan kemudian.",
     "monthly.dates": "Minggu ketiga mendatang",
-    "facts.timeFull": "10 AM – 12 PM",
-    "facts.arrival": "Pendaftaran di lokasi dibuka pukul 9:30 AM. Acara dimulai pukul 10:00 AM.",
+    "facts.timeFull": "9 AM – 6 PM",
+    "facts.arrival": "Pendaftaran di lokasi dibuka pukul 9:00 AM. Acara dimulai pukul 9:00 AM.",
     "facts.venueFull": "Old Kallang Airport (OKA)",
     "facts.registrationFull": "Pendaftaran segera dibuka. Peserta yang datang langsung dipersilakan.",
     "directions.sheltered": "Jalur pejalan kaki beratap",
@@ -119,7 +119,7 @@ TulusI18n.register({
 
   tl: {
     "meta.title": "TulusSG Sports Carnival | Linggo, 10 Enero 2027",
-    "meta.description": "TulusSG Sports Carnival sa Linggo, 10 Enero 2027, 10am–12pm sa Old Kallang Airport (OKA). Bukas ang online registration hanggang 8 Enero 2027; puwede ang walk-in. Ang unang 20 domestic worker na magre-register online ay makakatanggap ng $5 EZ-Link card. May mga kondisyon.",
+    "meta.description": "TulusSG Sports Carnival sa Linggo, 10 Enero 2027, 9am–6pm sa Old Kallang Airport (OKA). Bukas ang online registration hanggang 8 Enero 2027; puwede ang walk-in. Ang unang 20 domestic worker na magre-register online ay makakatanggap ng $5 EZ-Link card. May mga kondisyon.",
     "hero.tag": "Isang pagtutulungang event",
     'hero.title': 'TulusSG Sports Carnival',
     'hero.line1': "Pickleball.",
@@ -161,8 +161,8 @@ TulusI18n.register({
     "monthly.title": "Buwanang sports activities",
     "monthly.p": "Tuwing ikatlong Linggo ng buwan sa OKA, 10am–12pm. Iaanunsyo sa ibang pagkakataon ang uri ng aktibidad.",
     "monthly.dates": "Mga susunod na ikatlong Linggo",
-    "facts.timeFull": "10am – 12pm",
-    "facts.arrival": "Magbubukas ang on-site registration nang 9:30 AM. Magsisimula ang event nang 10:00 AM.",
+    "facts.timeFull": "9am – 6pm",
+    "facts.arrival": "Magbubukas ang on-site registration nang 9:00 AM. Magsisimula ang event nang 9:00 AM.",
     "facts.venueFull": "Old Kallang Airport (OKA)",
     "facts.registrationFull": "Malapit nang magbukas ang registration. Puwede ang walk-in.",
     "directions.sheltered": "May bubong na daanan",
@@ -172,7 +172,7 @@ TulusI18n.register({
 
   my: {
     "meta.title": "TulusSG Sports Carnival | 2027 ခုနှစ် ဇန်နဝါရီ 10 ရက် (တနင်္ဂနွေ)",
-    "meta.description": "TulusSG Sports Carnival ကို 2027 ခုနှစ် ဇန်နဝါရီ 10 ရက် တနင်္ဂနွေနေ့ 10 AM မှ 12 PM အထိ ကလန်းလေဆိပ်ဟောင်း (OKA) တွင် ကျင်းပပါမည်။ အွန်လိုင်းစာရင်းသွင်းခြင်းကို 2027 ခုနှစ် ဇန်နဝါရီလ 8 ရက်အထိ ဖွင့်ထားပါသည်။ အွန်လိုင်းမှ ပထမဆုံး စာရင်းသွင်းသည့် အိမ်အကူ 20 ဦးသည် $5 တန် EZ-Link ကတ် ရရှိပါမည်။ စည်းကမ်းချက်များ ရှိပါသည်။",
+    "meta.description": "TulusSG Sports Carnival ကို 2027 ခုနှစ် ဇန်နဝါရီ 10 ရက် တနင်္ဂနွေနေ့ 9 AM မှ 6 PM အထိ ကလန်းလေဆိပ်ဟောင်း (OKA) တွင် ကျင်းပပါမည်။ အွန်လိုင်းစာရင်းသွင်းခြင်းကို 2027 ခုနှစ် ဇန်နဝါရီလ 8 ရက်အထိ ဖွင့်ထားပါသည်။ အွန်လိုင်းမှ ပထမဆုံး စာရင်းသွင်းသည့် အိမ်အကူ 20 ဦးသည် $5 တန် EZ-Link ကတ် ရရှိပါမည်။ စည်းကမ်းချက်များ ရှိပါသည်။",
     "hero.tag": "ပူးပေါင်းကျင်းပသည့်ပွဲ",
     'hero.title': 'TulusSG Sports Carnival',
     'hero.line1': "ပစ်ကယ်ဘော။",
@@ -214,8 +214,8 @@ TulusI18n.register({
     "monthly.title": "လစဉ် အားကစားလှုပ်ရှားမှုများ",
     "monthly.p": "လစဉ် တတိယ တနင်္ဂနွေနေ့တိုင်း OKA တွင် 10 AM မှ 12 PM အထိ ကျင်းပပါမည်။ လှုပ်ရှားမှု အမျိုးအစားကို နောက်မှ ကြေညာပါမည်။",
     "monthly.dates": "လာမည့် တတိယ တနင်္ဂနွေနေ့များ",
-    "facts.timeFull": "10 AM – 12 PM",
-    "facts.arrival": "ပွဲနေရာတွင် စာရင်းသွင်းခြင်းကို 9:30 AM တွင် ဖွင့်ပါမည်။ ပွဲကို 10:00 AM တွင် စတင်ပါမည်။",
+    "facts.timeFull": "9 AM – 6 PM",
+    "facts.arrival": "ပွဲနေရာတွင် စာရင်းသွင်းခြင်းကို 9:00 AM တွင် ဖွင့်ပါမည်။ ပွဲကို 9:00 AM တွင် စတင်ပါမည်။",
     "facts.venueFull": "Old Kallang Airport (OKA)",
     "facts.registrationFull": "စာရင်းသွင်းခြင်း မကြာမီ ဖွင့်ပါမည်။ စာရင်းမသွင်းဘဲ လာရောက်နိုင်ပါသည်။",
     "directions.sheltered": "အမိုးပါသော လမ်းလျှောက်လမ်း",
@@ -227,7 +227,7 @@ TulusI18n.register({
   // text for this language (the shared file only has en/id/tl/my).
   bn: {
     "meta.title": "TulusSG স্পোর্টস কার্নিভাল | রবিবার, ১০ জানুয়ারি ২০২৭",
-    "meta.description": "রবিবার, ১০ জানুয়ারি ২০২৭ ১০ AM থেকে ১২ PM পর্যন্ত ওল্ড কালাং বিমানবন্দরে (OKA) TulusSG স্পোর্টস কার্নিভাল। অনলাইন নিবন্ধন ৮ জানুয়ারি ২০২৭ পর্যন্ত খোলা আছে। নিবন্ধন ছাড়াও আসা যাবে। অনলাইনে নিবন্ধনকারী প্রথম ২০ জন গৃহকর্মী $5 মূল্যের EZ-Link কার্ড পাবেন। শর্ত প্রযোজ্য।",
+    "meta.description": "রবিবার, ১০ জানুয়ারি ২০২৭ ৯ AM থেকে ৬ PM পর্যন্ত ওল্ড কালাং বিমানবন্দরে (OKA) TulusSG স্পোর্টস কার্নিভাল। অনলাইন নিবন্ধন ৮ জানুয়ারি ২০২৭ পর্যন্ত খোলা আছে। নিবন্ধন ছাড়াও আসা যাবে। অনলাইনে নিবন্ধনকারী প্রথম ২০ জন গৃহকর্মী $5 মূল্যের EZ-Link কার্ড পাবেন। শর্ত প্রযোজ্য।",
     "hero.tag": "একটি যৌথ আয়োজন",
     'hero.title': "TulusSG স্পোর্টস কার্নিভাল",
     'hero.line1': "পিকলবল।",
@@ -269,8 +269,8 @@ TulusI18n.register({
     "monthly.title": "মাসিক খেলাধুলার কার্যক্রম",
     "monthly.p": "প্রতি মাসের তৃতীয় রবিবার OKA-তে, ১০ AM থেকে ১২ PM পর্যন্ত। কার্যক্রমের ধরন পরে জানানো হবে।",
     "monthly.dates": "আগামী তৃতীয় রবিবারগুলো",
-    "facts.timeFull": "১০ AM – ১২ PM",
-    "facts.arrival": "অনুষ্ঠানস্থলে নিবন্ধন শুরু হবে ৯:৩০ AM-এ। অনুষ্ঠান শুরু হবে ১০:০০ AM-এ।",
+    "facts.timeFull": "৯ AM – ৬ PM",
+    "facts.arrival": "অনুষ্ঠানস্থলে নিবন্ধন শুরু হবে ৯:০০ AM-এ। অনুষ্ঠান শুরু হবে ৯:০০ AM-এ।",
     "facts.venueFull": "Old Kallang Airport (OKA)",
     "facts.registrationFull": "নিবন্ধন শীঘ্রই শুরু হবে। নিবন্ধন ছাড়াও আসা যাবে।",
     "directions.sheltered": "ছাউনিযুক্ত হাঁটার পথ",
@@ -282,7 +282,7 @@ TulusI18n.register({
   // text for this language (the shared file only has en/id/tl/my).
   ta: {
     "meta.title": "TulusSG விளையாட்டுத் திருவிழா | ஞாயிறு, 10 ஜனவரி 2027",
-    "meta.description": "TulusSG விளையாட்டுத் திருவிழா, ஞாயிறு 10 ஜனவரி 2027, 10 AM முதல் 12 PM வரை பழைய காலாங் விமான நிலையத்தில் (OKA). ஆன்லைன் பதிவு 8 ஜனவரி 2027 வரை திறந்திருக்கும். நேரில் வரலாம். ஆன்லைனில் முதலில் பதிவு செய்யும் 20 வீட்டுப் பணியாளர்களுக்கு $5 மதிப்புள்ள EZ-Link அட்டை வழங்கப்படும். விதிமுறைகள் பொருந்தும்.",
+    "meta.description": "TulusSG விளையாட்டுத் திருவிழா, ஞாயிறு 10 ஜனவரி 2027, 9 AM முதல் 6 PM வரை பழைய காலாங் விமான நிலையத்தில் (OKA). ஆன்லைன் பதிவு 8 ஜனவரி 2027 வரை திறந்திருக்கும். நேரில் வரலாம். ஆன்லைனில் முதலில் பதிவு செய்யும் 20 வீட்டுப் பணியாளர்களுக்கு $5 மதிப்புள்ள EZ-Link அட்டை வழங்கப்படும். விதிமுறைகள் பொருந்தும்.",
     "hero.tag": "ஒரு கூட்டு நிகழ்வு",
     'hero.title': "TulusSG விளையாட்டுத் திருவிழா",
     'hero.line1': "பிக்கிள்பால்.",
@@ -324,8 +324,8 @@ TulusI18n.register({
     "monthly.title": "மாதாந்திர விளையாட்டு நடவடிக்கைகள்",
     "monthly.p": "ஒவ்வொரு மாதமும் மூன்றாவது ஞாயிற்றுக்கிழமை OKA-வில் 10 AM முதல் 12 PM வரை நடைபெறும். நடவடிக்கையின் வகை பின்னர் அறிவிக்கப்படும்.",
     "monthly.dates": "வரவிருக்கும் மூன்றாவது ஞாயிற்றுக்கிழமைகள்",
-    "facts.timeFull": "10 AM – 12 PM",
-    "facts.arrival": "நிகழ்விடத்தில் பதிவு 9:30 AM-க்குத் தொடங்கும். நிகழ்ச்சி 10:00 AM-க்குத் தொடங்கும்.",
+    "facts.timeFull": "9 AM – 6 PM",
+    "facts.arrival": "நிகழ்விடத்தில் பதிவு 9:00 AM-க்குத் தொடங்கும். நிகழ்ச்சி 9:00 AM-க்குத் தொடங்கும்.",
     "facts.venueFull": "Old Kallang Airport (OKA)",
     "facts.registrationFull": "பதிவு விரைவில் தொடங்கும். பதிவு செய்யாமலும் நேரில் வரலாம்.",
     "directions.sheltered": "கூரையுள்ள நடைபாதை",
@@ -337,7 +337,7 @@ TulusI18n.register({
   // text for this language (the shared file only has en/id/tl/my).
   zh: {
     "meta.title": "TulusSG 运动嘉年华 | 2027年1月10日（星期日）",
-    "meta.description": "TulusSG 运动嘉年华，2027年1月10日（星期日），10 AM 至 12 PM，在旧加冷机场（OKA）举行。网上报名开放至2027年1月8日，欢迎直接到场。最先在网上报名的20位家庭帮佣可获得$5 EZ-Link 卡。须符合条款与条件。",
+    "meta.description": "TulusSG 运动嘉年华，2027年1月10日（星期日），9 AM 至 6 PM，在旧加冷机场（OKA）举行。网上报名开放至2027年1月8日，欢迎直接到场。最先在网上报名的20位家庭帮佣可获得$5 EZ-Link 卡。须符合条款与条件。",
     "hero.tag": "联合举办的活动",
     'hero.title': "TulusSG 运动嘉年华",
     'hero.line1': "匹克球。",
@@ -379,8 +379,8 @@ TulusI18n.register({
     "monthly.title": "每月体育活动",
     "monthly.p": "每月第三个星期日 10 AM 至 12 PM 在 OKA 举行。活动类型稍后公布。",
     "monthly.dates": "即将到来的第三个星期日",
-    "facts.timeFull": "10 AM 至 12 PM",
-    "facts.arrival": "现场登记于 9:30 AM 开始，活动于 10:00 AM 开始。",
+    "facts.timeFull": "9 AM 至 6 PM",
+    "facts.arrival": "现场登记于 9:00 AM 开始，活动于 9:00 AM 开始。",
     "facts.venueFull": "Old Kallang Airport（OKA）",
     "facts.registrationFull": "报名即将开始，欢迎直接到场。",
     "directions.sheltered": "有遮盖的步行路线",
