@@ -44,12 +44,14 @@ const expect = [
   // [time, slug, status, section]
   ['2026-10-16T12:00:00', 'share-your-story', 'open', 'upcoming'],
   ['2026-10-16T12:00:00', 'share-your-story-migrant-workers', 'coming-soon', 'upcoming'],
-  ['2026-10-16T12:00:00', 'sports-carnival', 'coming-soon', 'upcoming'],
+  ['2026-12-29T14:30:00', 'sports-carnival', 'open', 'upcoming'],
+  ['2027-01-11T23:58:59', 'sports-carnival', 'open', 'upcoming'],
+  ['2027-01-11T23:59:00', 'sports-carnival', 'closed', 'upcoming'],
   ['2026-10-25T23:59:59', 'share-your-story-migrant-workers', 'coming-soon', 'upcoming'],
   ['2026-10-26T00:00:00', 'share-your-story-migrant-workers', 'open', 'upcoming'],
   ['2026-11-26T23:59:59', 'share-your-story-migrant-workers', 'open', 'upcoming'],
   ['2026-11-27T00:00:00', 'share-your-story-migrant-workers', 'completed', 'past'],
-  ['2027-01-17T18:00:00', 'sports-carnival', 'coming-soon', 'upcoming'],
+  ['2027-01-17T18:00:00', 'sports-carnival', 'closed', 'upcoming'],
   ['2027-01-18T00:00:00', 'sports-carnival', 'completed', 'past'],
   // D1 (16 Oct 2026): the domestic workers campaign closes by itself at 16 Nov 00:00 SGT
   ['2026-11-15T23:59:59', 'share-your-story', 'open', 'upcoming'],
@@ -63,7 +65,7 @@ for (const [time, slug, status, section] of expect) {
 // Never "Open" unless a form exists and the registration window is open (the same rule the API enforces).
 for (const c of list) {
   for (let t = at('2026-10-01T00:00:00'); t < at('2027-03-01T00:00:00'); t += 3600000) {
-    if (W.TULUS_PUBLIC_STATUS(c, t) === 'open' && (c.form === false || W.TULUS_CAMPAIGN_STATE(c, t) !== 'active')) {
+    if (W.TULUS_PUBLIC_STATUS(c, t) === 'open' && ((c.form === false && !c.registerPage) || W.TULUS_CAMPAIGN_STATE(c, t) !== 'active')) {
       problems.push(`${c.slug} shown as Open at ${new Date(t).toISOString()} while registration is not accepted`); break;
     }
   }
