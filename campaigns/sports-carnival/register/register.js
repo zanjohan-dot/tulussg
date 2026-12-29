@@ -45,7 +45,7 @@
       if (widget !== null) turnstile.remove(widget);
       robotLang = lang; robotToken = '';
       widget = turnstile.render('#robot-box', { sitekey: site, action: 'carnival', language: lang, size: 'flexible', theme: 'light',
-        callback: function (k) { robotToken = k; if (errors.robot) { delete errors.robot; note = ''; render(); } },
+        callback: function (k) { robotToken = k; if (errors.robot) { delete errors.robot; if (note === 'check') note = ''; render(); } },
         'expired-callback': function () { robotToken = ''; },
         'error-callback': function () { robotToken = ''; errors.robot = 'robot'; render(); return true; } });
     }).catch(function () { errors.robot = 'robot'; render(); });
@@ -155,7 +155,7 @@
         done = { reference: r.reference, gift: r.gift, phone: p };
         store(DONE, done); store(DRAFT, null); render(); $('done-title').focus(); window.scrollTo(0, 0); return;
       }
-      if (site) { robotReset(); if (r.field === 'human') { r.field = 'robot'; r.code = 'robot'; } } // each token works once
+      if (site) { robotReset(); if (r.field === 'human') { r.field = ''; r.code = 'unsure'; } } // each token works once; the widget renews itself, so ask for one more tap
       if (r.challenge) { challenge = r.challenge; form.human.value = ''; }
       if (r.code === 'full' || r.code === 'closed' || r.code === 'soon') { state = r.code; render(); $('reg-message').scrollIntoView({ block: 'center' }); return; }
       if (r.field && FIELDS.indexOf(r.field) !== -1) { errors[r.field] = r.code; note = 'check'; render(); focusFirst(); return; }
