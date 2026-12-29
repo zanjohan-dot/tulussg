@@ -103,6 +103,8 @@
       $('done-ref').textContent = done.reference;
       $('done-next').textContent = t('done.next').replace('{phone}', done.phone);
       $('done-gift').hidden = done.gift !== 'S$5 EZ-Link';
+      $('done-wa').hidden = $('done-wa-help').hidden = !done.whatsapp;
+      if (done.whatsapp) $('done-wa').href = 'https://wa.me/' + done.whatsapp.slice(1) + '?text=' + encodeURIComponent(t('done.wa.msg') + '\n' + done.reference + '\n' + 'https://www.tulussg.com/campaigns/sports-carnival/pass/?lang=' + TulusI18n.lang() + '#' + done.reference);
       $('done-pass').href = '../pass/?lang=' + TulusI18n.lang() + '#' + done.reference;
       return;
     }
@@ -152,7 +154,7 @@
       consent: form.consent.checked, requestId: requestId, website: form.website.value, human: site ? { turnstile: robotToken } : { token: challenge.token, answer: form.human.value } }).then(function (r) {
       sending = false;
       if (r.ok) {
-        done = { reference: r.reference, gift: r.gift, phone: p };
+        done = { reference: r.reference, gift: r.gift, phone: p, whatsapp: r.whatsapp };
         store(DONE, done); store(DRAFT, null); render(); $('done-title').focus(); window.scrollTo(0, 0); return;
       }
       if (site) { robotReset(); if (r.field === 'human') { r.field = ''; r.code = 'unsure'; } } // each token works once; the widget renews itself, so ask for one more tap

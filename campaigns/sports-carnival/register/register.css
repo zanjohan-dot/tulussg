@@ -10,6 +10,7 @@ input.reg-human{max-width:140px}
 [aria-invalid=true]:not([type=radio],[type=checkbox]){border-color:var(--error)!important}
 .reg-wait{margin-top:10px;text-align:center}
 .reg-ref{margin:0 0 18px;font-size:26px;font-weight:700;letter-spacing:.04em;color:var(--terra-d);overflow-wrap:anywhere;user-select:all}
+#done-wa-help{margin:8px 0 18px;white-space:pre-line;overflow-wrap:anywhere}
 #reg-done h2:focus{outline:none}#reg-done .btn+.btn{margin-top:12px}
 .pass{max-width:460px;margin:12px auto 40px;text-align:center}
 .pass canvas{display:block;width:100%;height:auto;margin-bottom:16px;border-radius:14px;box-shadow:0 8px 30px rgba(44,32,21,.16)}
