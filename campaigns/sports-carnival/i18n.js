@@ -44,7 +44,6 @@ TulusI18n.register({
     'notice.cta': 'Follow our WhatsApp Channel for updates',
     'lang.notice': "This page is available in English, Bahasa Indonesia, Filipino, Burmese, Bengali, Tamil and Chinese. Each version is meant to say the same thing. If anything is unclear, or a translation seems wrong, please tell us at admin@tulussg.com.",
     'banner.alt': "Illustration: women playing pickleball and football in Singapore",
-    'banner.note': "Illustration only.",
 
     "partners.title": "Partners",
     "collaborators.title": "Collaborators",
@@ -97,7 +96,6 @@ TulusI18n.register({
     'notice.cta': 'Ikuti Saluran WhatsApp kami untuk kabar terbaru',
     'lang.notice': "Halaman ini tersedia dalam bahasa Inggris, Bahasa Indonesia, Filipino, Burma, Bengali, Tamil, dan Mandarin. Setiap versi dimaksudkan untuk menyampaikan hal yang sama. Jika ada yang kurang jelas atau terjemahan tampak keliru, mohon beri tahu kami di admin@tulussg.com.",
     'banner.alt': "Ilustrasi: perempuan bermain pickleball dan sepak bola di Singapura",
-    'banner.note': "Hanya ilustrasi.",
 
     "partners.title": "Mitra",
     "collaborators.title": "Kolaborator",
@@ -150,7 +148,6 @@ TulusI18n.register({
     "notice.cta": "I-follow ang aming WhatsApp Channel para sa mga update",
     'lang.notice': "Available ang page na ito sa English, Bahasa Indonesia, Filipino, Burmese, Bengali, Tamil at Chinese. Pareho dapat ang sinasabi ng bawat bersyon. Kung may hindi malinaw o mukhang mali ang translation, pakisabi sa amin sa admin@tulussg.com.",
     'banner.alt': "Ilustrasyon: mga babaeng naglalaro ng pickleball at football sa Singapore",
-    'banner.note': "Ilustrasyon lamang.",
 
     "partners.title": "Mga Partner",
     "collaborators.title": "Mga Collaborator",
@@ -203,7 +200,6 @@ TulusI18n.register({
     "notice.cta": "နောက်ဆုံးသတင်းများအတွက် ကျွန်ုပ်တို့၏ WhatsApp Channel ကို follow လုပ်ပါ",
     'lang.notice': "ဤစာမျက်နှာကို အင်္ဂလိပ်၊ အင်ဒိုနီးရှား၊ ဖိလစ်ပိုင်၊ မြန်မာ၊ ဘင်္ဂါလီ၊ တမီးလ်နှင့် တရုတ် ဘာသာများဖြင့် ဖတ်ရှုနိုင်ပါသည်။ ဗားရှင်းတိုင်းသည် အဓိပ္ပာယ်တူညီစေရန် ရည်ရွယ်ပါသည်။ နားမလည်သည်များ ရှိပါက သို့မဟုတ် ဘာသာပြန် မှားနေပုံရပါက admin@tulussg.com သို့ အကြောင်းကြားပေးပါ။",
     'banner.alt': "သရုပ်ဖော်ပုံ - စင်္ကာပူတွင် pickleball နှင့် ဘောလုံး ကစားနေကြသော အမျိုးသမီးများ",
-    'banner.note': "သရုပ်ဖော်ပုံသာ ဖြစ်ပါသည်။",
 
     "partners.title": "မိတ်ဖက်များ",
     "collaborators.title": "ပူးပေါင်းဆောင်ရွက်သူများ",
@@ -258,7 +254,6 @@ TulusI18n.register({
     'notice.cta': "খবর পেতে আমাদের WhatsApp চ্যানেল ফলো করুন",
     "lang.notice": "এই পৃষ্ঠাটি ইংরেজি, বাহাসা ইন্দোনেশিয়া, ফিলিপিনো, বার্মিজ, বাংলা, তামিল ও চীনা ভাষায় পাওয়া যায়। প্রতিটি ভাষায় একই কথা বলাই উদ্দেশ্য। কিছু বুঝতে অসুবিধা হলে বা অনুবাদে ভুল মনে হলে admin@tulussg.com-এ আমাদের জানান।",
     'banner.alt': "চিত্রণ: সিঙ্গাপুরে নারীরা পিকলবল ও ফুটবল খেলছেন",
-    'banner.note': "শুধু চিত্রণ।",
 
     "partners.title": "পার্টনার",
     "collaborators.title": "সহযোগী",
@@ -313,7 +308,6 @@ TulusI18n.register({
     'notice.cta': "புதிய தகவல்களுக்கு எங்கள் WhatsApp சேனலைப் பின்தொடருங்கள்",
     'lang.notice': "இந்தப் பக்கம் ஆங்கிலம், பஹாசா இந்தோனேசியா, ஃபிலிப்பினோ, பர்மியம், வங்காளம், தமிழ், சீனம் ஆகிய மொழிகளில் உள்ளது. ஒவ்வொரு மொழியிலும் ஒரே பொருள் தரும்படி எழுதப்பட்டுள்ளது. ஏதேனும் புரியவில்லை என்றாலோ, மொழிபெயர்ப்பில் தவறு இருப்பதாகத் தோன்றினாலோ admin@tulussg.com என்ற முகவரியில் எங்களுக்குத் தெரிவியுங்கள்.",
     'banner.alt': "விளக்கப்படம்: சிங்கப்பூரில் பிக்கிள்பால், கால்பந்து விளையாடும் பெண்கள்",
-    'banner.note': "விளக்கப்படம் மட்டுமே.",
 
     "partners.title": "கூட்டாளிகள்",
     "collaborators.title": "இணைந்து செயல்படுபவர்கள்",
@@ -368,7 +362,6 @@ TulusI18n.register({
     'notice.cta': "关注我们的 WhatsApp 频道，获取最新消息",
     'lang.notice': "本页面提供英文、印尼文、菲律宾文、缅甸文、孟加拉文、泰米尔文和中文版本。各版本旨在表达相同的内容。如有不清楚的地方，或觉得翻译有误，请发邮件至 admin@tulussg.com 告诉我们。",
     "banner.alt": "插画：女性在新加坡打匹克球和踢足球",
-    'banner.note': "仅为示意图。",
 
     "partners.title": "合作伙伴",
     "collaborators.title": "协作单位",
