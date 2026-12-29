@@ -89,7 +89,7 @@ window.TULUS_CAMPAIGNS = [
 // Event line-up from Zan, 29 Dec 2026 (it replaces "every third Sunday, 10am-12pm"). Calendar only: the Carnival is already a
 // campaign above, so it must not be repeated here. 17 January is registered on the Carnival's register/ page.
 window.TULUS_SPORTS_SESSIONS = [{ date: '2027-01-17', time: '10:00–11:30', category: 'sports', location: 'OKA', places: 20, titleKey: 'pickleball.title', detailsKey: 'pickleball.time' }]
-  .concat(['2027-01-17', '2027-02-21', '2027-03-21', '2027-04-18', '2027-05-16', '2027-06-27', '2027-07-25', '2027-08-15', '2027-09-19', '2027-10-17', '2027-11-21', '2027-12-19'].map(function (date) {
+  .concat(['2027-01-17', '2027-02-21', '2027-03-21', '2027-04-18', '2027-05-16', '2027-06-20', '2027-07-18', '2027-08-15', '2027-09-19', '2027-10-17', '2027-11-21', '2027-12-19'].map(function (date) {
     return { date: date, time: '11:30–12:30', category: 'sports', location: 'OKA', places: 40, titleKey: 'drums.title', detailsKey: 'drums.time' };
   }));
 
