@@ -7,8 +7,8 @@
   'use strict';
   var t = TulusI18n.t, $ = function (id) { return document.getElementById(id); };
   var api = (window.CARNIVAL_CONFIG || {}).api, DRAFT = 'tulus.carnival.draft', DONE = 'tulus.carnival.done';
-  var form = $('reg-form'), FIELDS = ['category', 'name', 'phone', 'nationality', 'human', 'consent'];
-  var challenge = null, state = 'loading', errors = {}, note = '', sending = false, done = null, requestId = newId();
+  var form = $('reg-form'), FIELDS = ['category', 'name', 'phone', 'nationality', 'robot', 'human', 'consent'];
+  var challenge = null, site = '', widget = null, robotToken = '', robotLang = '', state = 'loading', errors = {}, note = '', sending = false, done = null, requestId = newId();
 
   function newId() {
     if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
@@ -28,6 +28,29 @@
       .then(function (r) { return r.json(); }) // an HTML error or sign-in page is not JSON and lands in catch
       .then(function (r) { clearTimeout(timer); return r; }, function (e) { clearTimeout(timer); throw e; });
   }
+
+  // ---- Cloudflare Turnstile: used when the backend gives a site key; otherwise the small sum is used
+  function robotLoad() {
+    if (window.turnstile) return Promise.resolve(); // so no element here may have the id "turnstile"
+    return robotLoad.p = robotLoad.p || new Promise(function (ok, no) {
+      var s = document.createElement('script'); s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+      s.onload = ok; s.onerror = function () { robotLoad.p = null; s.remove(); no(Error('blocked')); }; document.head.appendChild(s);
+    });
+  }
+  function robot() {
+    if (!site || (state !== 'open' && state !== 'full')) return;
+    var lang = { en: 'en', id: 'id', tl: 'tl', zh: 'zh-cn' }[TulusI18n.lang()] || 'auto'; // no Burmese, Bengali or Tamil at Cloudflare: the label above is ours
+    robotLoad().then(function () {
+      if (widget !== null && robotLang === lang) return;
+      if (widget !== null) turnstile.remove(widget);
+      robotLang = lang; robotToken = '';
+      widget = turnstile.render('#robot-box', { sitekey: site, action: 'carnival', language: lang, size: 'flexible', theme: 'light',
+        callback: function (k) { robotToken = k; if (errors.robot) { delete errors.robot; note = ''; render(); } },
+        'expired-callback': function () { robotToken = ''; },
+        'error-callback': function () { robotToken = ''; errors.robot = 'robot'; render(); return true; } });
+    }).catch(function () { errors.robot = 'robot'; render(); });
+  }
+  function robotReset() { robotToken = ''; if (widget !== null && window.turnstile) turnstile.reset(widget); }
 
   // ---- phone: one number box plus a country list, sent as one international number
   function digits(s) { return s.replace(/[\u1040-\u1049\u09e6-\u09ef\u0be6-\u0bef\uff10-\uff19]/g, function (c) { var n = c.charCodeAt(0), b = n >= 0xff10 ? 0xff10 : n >= 0x1040 ? 0x1040 : n >= 0x0be6 ? 0x0be6 : 0x09e6; return String(n - b); }); }
@@ -49,7 +72,7 @@
     if (!form.name.value.trim()) e.name = 'name';
     if (p.code) e.phone = p.code;
     if (!form.nationality.value) e.nationality = 'nationality';
-    if (!form.human.value.trim()) e.human = 'human_expired';
+    if (site) { if (!robotToken) { e.robot = 'robot'; robot(); } } else if (!form.human.value.trim()) e.human = 'human_expired';
     if (!form.consent.checked) e.consent = 'consent';
     return e;
   }
@@ -88,6 +111,7 @@
     $('reg-retry').hidden = state !== 'error';
     $('cat-mdw').disabled = state === 'full';
     if (state === 'full') $('cat-mdw').checked = false;
+    $('robot').hidden = !site; $('sum').hidden = !!site;
     if (challenge) $('human-label').textContent = t('reg.human').replace('{a}', challenge.a).replace('{b}', challenge.b);
     FIELDS.forEach(function (f) {
       var p = $(f + '-error'), c = errors[f]; p.hidden = !c; p.textContent = c ? msg(c) : '';
@@ -99,7 +123,7 @@
   }
   function draft() { store(DRAFT, { category: category(), name: form.name.value, phone: form.phone.value, cc: form.phoneCountry.value, nationality: form.nationality.value, consent: form.consent.checked, id: requestId }); }
   function focusFirst() {
-    for (var i = 0; i < FIELDS.length; i++) if (errors[FIELDS[i]]) { var el = form.querySelector('[name=' + FIELDS[i] + ']:not(:disabled)'); el.focus({ preventScroll: true }); el.closest('.field,fieldset').scrollIntoView({ block: 'center' }); return; }
+    for (var i = 0; i < FIELDS.length; i++) if (errors[FIELDS[i]]) { var el = form.querySelector('[name=' + FIELDS[i] + ']:not(:disabled)') || $(FIELDS[i]); el.focus({ preventScroll: true }); el.closest('.field,fieldset').scrollIntoView({ block: 'center' }); return; }
   }
 
   function status() {
@@ -107,7 +131,7 @@
     state = 'loading'; render();
     call({ action: 'status' }).then(function (r) {
       if (!r.ok) throw Error(r.code);
-      challenge = r.challenge; state = r.state; $('reg-test').hidden = !r.test; render();
+      challenge = r.challenge; site = r.turnstile || ''; state = r.state; $('reg-test').hidden = !r.test; render(); robot();
     }).catch(function () { state = 'error'; render(); });
   }
 
@@ -125,25 +149,26 @@
     if (Object.keys(errors).length) { note = 'check'; render(); focusFirst(); return; }
     var p = phone().value; sending = true; draft(); render();
     send({ action: 'register', category: category(), name: form.name.value, phone: p, nationality: form.nationality.value, language: TulusI18n.lang(),
-      consent: form.consent.checked, requestId: requestId, website: form.website.value, human: { token: challenge.token, answer: form.human.value } }).then(function (r) {
+      consent: form.consent.checked, requestId: requestId, website: form.website.value, human: site ? { turnstile: robotToken } : { token: challenge.token, answer: form.human.value } }).then(function (r) {
       sending = false;
       if (r.ok) {
         done = { reference: r.reference, gift: r.gift, phone: p };
         store(DONE, done); store(DRAFT, null); render(); $('done-title').focus(); window.scrollTo(0, 0); return;
       }
+      if (site) { robotReset(); if (r.field === 'human') { r.field = 'robot'; r.code = 'robot'; } } // each token works once
       if (r.challenge) { challenge = r.challenge; form.human.value = ''; }
       if (r.code === 'full' || r.code === 'closed' || r.code === 'soon') { state = r.code; render(); $('reg-message').scrollIntoView({ block: 'center' }); return; }
       if (r.field && FIELDS.indexOf(r.field) !== -1) { errors[r.field] = r.code; note = 'check'; render(); focusFirst(); return; }
       note = r.code; render();
-    }).catch(function () { sending = false; note = navigator.onLine === false ? 'network' : 'unsure'; render(); });
+    }).catch(function () { sending = false; if (site) robotReset(); note = navigator.onLine === false ? 'network' : 'unsure'; render(); });
   });
   form.addEventListener('input', function (e) { if (errors[e.target.name]) { delete errors[e.target.name]; note = ''; render(); } draft(); });
   $('reg-retry').addEventListener('click', status);
   $('done-another').addEventListener('click', function () {
-    store(DONE, null); store(DRAFT, null); done = null; errors = {}; note = ''; requestId = newId(); form.reset(); status(); window.scrollTo(0, 0);
+    store(DONE, null); store(DRAFT, null); done = null; errors = {}; note = ''; requestId = newId(); form.reset(); robotReset(); status(); window.scrollTo(0, 0);
   });
 
-  TulusI18n.onChange(function () { nationalities(); render(); });
+  TulusI18n.onChange(function () { nationalities(); render(); robot(); });
   TulusI18n.start();
   // A reload (common in WhatsApp's own browser) must not lose the answers or the result.
   done = load(DONE);

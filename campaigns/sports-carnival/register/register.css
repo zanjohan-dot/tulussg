@@ -4,6 +4,7 @@
 .reg-place{line-height:1.5}
 .reg-test{margin:0 0 14px;padding:10px 14px;border-radius:8px;background:#A3261A;color:#fff;font-weight:700;text-align:center}
 #reg-form,#reg-done,#reg-message{max-width:640px;margin:14px auto 40px}
+#robot-box{min-height:65px}
 input.reg-human{max-width:140px}
 .option:has(input:disabled){opacity:.55;cursor:not-allowed}
 [aria-invalid=true]:not([type=radio],[type=checkbox]){border-color:var(--error)!important}
