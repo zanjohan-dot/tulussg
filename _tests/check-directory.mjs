@@ -45,14 +45,14 @@ const expect = [
   ['2026-10-16T12:00:00', 'share-your-story', 'open', 'upcoming'],
   ['2026-10-16T12:00:00', 'share-your-story-migrant-workers', 'coming-soon', 'upcoming'],
   ['2026-12-29T14:30:00', 'sports-carnival', 'open', 'upcoming'],
-  ['2027-01-11T23:58:59', 'sports-carnival', 'open', 'upcoming'],
-  ['2027-01-11T23:59:00', 'sports-carnival', 'closed', 'upcoming'],
+  ['2027-01-08T23:58:59', 'sports-carnival', 'open', 'upcoming'],
+  ['2027-01-08T23:59:00', 'sports-carnival', 'closed', 'upcoming'],
   ['2026-10-25T23:59:59', 'share-your-story-migrant-workers', 'coming-soon', 'upcoming'],
   ['2026-10-26T00:00:00', 'share-your-story-migrant-workers', 'open', 'upcoming'],
   ['2026-11-26T23:59:59', 'share-your-story-migrant-workers', 'open', 'upcoming'],
   ['2026-11-27T00:00:00', 'share-your-story-migrant-workers', 'completed', 'past'],
-  ['2027-01-17T18:00:00', 'sports-carnival', 'closed', 'upcoming'],
-  ['2027-01-18T00:00:00', 'sports-carnival', 'completed', 'past'],
+  ['2027-01-10T18:00:00', 'sports-carnival', 'closed', 'upcoming'],
+  ['2027-01-11T00:00:00', 'sports-carnival', 'completed', 'past'],
   // D1 (16 Oct 2026): the domestic workers campaign closes by itself at 16 Nov 00:00 SGT
   ['2026-11-15T23:59:59', 'share-your-story', 'open', 'upcoming'],
   ['2026-11-16T00:00:00', 'share-your-story', 'completed', 'past'],
@@ -82,11 +82,11 @@ check('closed, no date → Past', W.TULUS_SECTION(fake({ status: 'closed' }), no
 check('information page with status active is never Open', W.TULUS_PUBLIC_STATUS(fake({ status: 'active', form: false, eventDate: '2027-02-01' }), now) === 'coming-soon');
 
 // ---- recurring sessions belong only to calendar; no duplicate January carnival.
-check('11 recurring sessions after January', W.TULUS_SPORTS_SESSIONS.length === 11);
+check('pickleball on 17 January, then 11 recurring sessions', W.TULUS_SPORTS_SESSIONS.length === 12 && W.TULUS_SPORTS_SESSIONS[0].date === '2027-01-17' && W.TULUS_SPORTS_SESSIONS[0].titleKey === 'pickleball.title');
 check('all recurring sessions occur on third Sunday and at 10:00–12:00', W.TULUS_SPORTS_SESSIONS.every(s => { const d = new Date(s.date + 'T00:00:00Z'); return d.getUTCDay() === 0 && d.getUTCDate() >= 15 && d.getUTCDate() <= 21 && s.time === '10:00–12:00' && s.location === 'OKA'; }));
-check('no duplicate recurring dates', new Set(W.TULUS_SPORTS_SESSIONS.map(s => s.date)).size === 11 && !W.TULUS_SPORTS_SESSIONS.some(s => s.date === find('sports-carnival').eventDate));
+check('no duplicate recurring dates', new Set(W.TULUS_SPORTS_SESSIONS.map(s => s.date)).size === 12 && !W.TULUS_SPORTS_SESSIONS.some(s => s.date === find('sports-carnival').eventDate));
 check('no monthly date grid on hub', !html.includes('class="sports-dates"'));
-check('home date tile corrected', read('index.html').includes('<span class="cal-day">17</span>'));
+check('home date tile corrected', read('index.html').includes('<span class="cal-day">10</span>'));
 
 // ---- Partner-logo precedence (Zan, 27 Dec 2026): DSA > SGPF > DASL > 24Asia.
 // Partners and collaborators are distinct groups; the event's TulusSG host mark is separate.

@@ -63,6 +63,7 @@ TulusI18n.register({
     "directions.cta": "Open walking directions",
     "monthly.details": "10am–12pm · OKA · Activity to be announced",
     "monthly.time": "10am–12pm · OKA",
+    "pickleball.title": "Introduction to Pickleball",
   },
 
   id: {
@@ -117,6 +118,7 @@ TulusI18n.register({
     "directions.cta": "Buka petunjuk jalan kaki",
     "monthly.details": "10 AM–12 PM · OKA · Jenis kegiatan akan diumumkan",
     "monthly.time": "10 AM–12 PM · OKA",
+    "pickleball.title": "Pengenalan Pickleball",
   },
 
   tl: {
@@ -171,6 +173,7 @@ TulusI18n.register({
     "directions.cta": "Buksan ang walking directions",
     "monthly.details": "10am–12pm · OKA · Iaanunsyo pa ang aktibidad",
     "monthly.time": "10am–12pm · OKA",
+    "pickleball.title": "Introduksyon sa Pickleball",
   },
 
   my: {
@@ -225,6 +228,7 @@ TulusI18n.register({
     "directions.cta": "လမ်းလျှောက်လမ်းညွှန် ဖွင့်ရန်",
     "monthly.details": "10 AM မှ 12 PM · OKA · လှုပ်ရှားမှုကို နောက်မှ ကြေညာပါမည်။",
     "monthly.time": "10 AM မှ 12 PM · OKA",
+    "pickleball.title": "ပစ်ကယ်ဘော မိတ်ဆက်",
   },
   // Bengali: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
   bn: {
@@ -279,6 +283,7 @@ TulusI18n.register({
     "directions.cta": "হাঁটার নির্দেশনা খুলুন",
     "monthly.details": "১০ AM–১২ PM · OKA · কার্যক্রম পরে জানানো হবে",
     "monthly.time": "১০ AM–১২ PM · OKA",
+    "pickleball.title": "পিকলবল পরিচিতি",
   },
   // Tamil: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
   ta: {
@@ -333,6 +338,7 @@ TulusI18n.register({
     "directions.cta": "நடந்து செல்லும் வழிகாட்டியைத் திறக்கவும்",
     "monthly.details": "10 AM முதல் 12 PM · OKA · நடவடிக்கை பின்னர் அறிவிக்கப்படும்",
     "monthly.time": "10 AM முதல் 12 PM · OKA",
+    "pickleball.title": "பிக்கிள்பால் அறிமுகம்",
   },
   // Simplified Chinese: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
   zh: {
@@ -387,5 +393,6 @@ TulusI18n.register({
     "directions.cta": "查看步行路线",
     "monthly.details": "10 AM 至 12 PM · OKA · 活动类型稍后公布",
     "monthly.time": "10 AM 至 12 PM · OKA",
+    "pickleball.title": "匹克球入门",
   },
 });

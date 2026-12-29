@@ -139,7 +139,7 @@
     // Recurring sports sessions are calendar-only, not campaign cards.
     if (state.cat === 'all' || state.cat === 'sports') {
       (window.TULUS_SPORTS_SESSIONS || []).forEach(function (s) {
-        add(s.date, 'event', { calendarOnly: true, titleKey: 'monthly.title', detailsKey: 'monthly.details', order: 4, pub: s.date < D.sgDate(nowMs()) ? 'completed' : 'coming-soon' });
+        add(s.date, 'event', { calendarOnly: true, titleKey: s.titleKey || 'monthly.title', detailsKey: s.detailsKey || 'monthly.details', order: 4, pub: s.date < D.sgDate(nowMs()) ? 'completed' : 'coming-soon' });
       });
     }
     return out.sort(function (a, b) { return a.day < b.day ? -1 : a.day > b.day ? 1 : (a.c.order || 0) - (b.c.order || 0); });
