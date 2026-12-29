@@ -18,6 +18,7 @@
  *   status        'active' (registration may open, see opensAt/closesAt) | 'coming-soon' | 'closed' | 'hidden' (draft:
  *                 not listed anywhere; its page shows "coming soon")
  *   form          false = information page, no registration form (Registration: not available)
+ *   registerPage  true = registration is on the campaign's own register/ page (used with form: false)
  *   opensAt / closesAt   REGISTRATION window, absolute times with +08:00. Before opensAt: Coming soon; from closesAt:
  *                 Closed. The API enforces the same window (tulussg-api src/config.js); change both together.
  *   period        CAMPAIGN period for display, Singapore dates: { start: 'YYYY-MM-DD', end: 'YYYY-MM-DD' }
@@ -68,12 +69,14 @@ window.TULUS_CAMPAIGNS = [
   },
   {
     slug: 'sports-carnival',
-    // COMING SOON (Zan, 16 Oct 2026): date Sunday 17 Jan 2027, 10am–12pm, OKA; registration coming soon.
-    // form: false = information page only. When registration is ready: build the form, then status/opensAt/closesAt.
+    // OPEN since 29 Dec 2026 (Zan). Sunday 17 Jan 2027, 10am–12pm, OKA. Registration is on its own page
+    // (register/, Apps Script "TulusSG Carnival LIVE"), so form stays false. Change closesAt together with the staff console.
     category: 'sports',
     audience: [],
-    status: 'coming-soon',
+    status: 'active',
+    closesAt: '2027-01-11T23:59:00+08:00',
     form: false,
+    registerPage: true,
     eventDate: '2027-01-17',
     eventTime: '10:00–12:00',
     order: 3,
@@ -124,7 +127,7 @@ window.TULUS_SPORTS_SESSIONS = ["2027-02-21","2027-03-21","2027-04-18","2027-05-
     t = now(t);
     var reg = window.TULUS_CAMPAIGN_STATE(c, t);
     if (reg === 'hidden') return 'hidden';
-    if (reg === 'active' && c.form !== false) return 'open';
+    if (reg === 'active' && (c.form !== false || c.registerPage)) return 'open';
     var last = lastDay(c);
     if (last && t >= sgDay(last) + DAY) return 'completed';
     if (reg === 'closed') return 'closed';
