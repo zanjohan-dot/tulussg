@@ -66,7 +66,7 @@ TulusI18n.register({
     "pickleball.title": "Introduction to Pickleball",
     "pickleball.time": "10am–11:30am · with Vijai · OKA · Maximum 20 people · For migrant domestic workers",
     "drums.title": "Drums-Up",
-    "drums.time": "11:30am–12:30pm · OKA · Maximum 40 people · For migrant domestic workers",
+    "drums.time": "11:30am–12:30pm · with Dean Ng · OKA · Maximum 40 people · For migrant domestic workers",
     "carnival.time": "9am–6pm · OKA",
   },
 
@@ -125,7 +125,7 @@ TulusI18n.register({
     "pickleball.title": "Pengenalan Pickleball",
     "pickleball.time": "10 AM–11:30 AM · bersama Vijai · OKA · Maksimal 20 orang · Untuk pekerja rumah tangga migran",
     "drums.title": "Drums-Up",
-    "drums.time": "11:30 AM–12:30 PM · OKA · Maksimal 40 orang · Untuk pekerja rumah tangga migran",
+    "drums.time": "11:30 AM–12:30 PM · bersama Dean Ng · OKA · Maksimal 40 orang · Untuk pekerja rumah tangga migran",
     "carnival.time": "9 AM–6 PM · OKA",
   },
 
@@ -184,7 +184,7 @@ TulusI18n.register({
     "pickleball.title": "Introduksyon sa Pickleball",
     "pickleball.time": "10am–11:30am · kasama si Vijai · OKA · Hanggang 20 tao · Para sa mga migrant domestic worker",
     "drums.title": "Drums-Up",
-    "drums.time": "11:30am–12:30pm · OKA · Hanggang 40 tao · Para sa mga migrant domestic worker",
+    "drums.time": "11:30am–12:30pm · kasama si Dean Ng · OKA · Hanggang 40 tao · Para sa mga migrant domestic worker",
     "carnival.time": "9am–6pm · OKA",
   },
 
@@ -243,7 +243,7 @@ TulusI18n.register({
     "pickleball.title": "ပစ်ကယ်ဘော မိတ်ဆက်",
     "pickleball.time": "10 AM မှ 11:30 AM · Vijai နှင့်အတူ · OKA · အများဆုံး လူ 20 ဦး · ရွှေ့ပြောင်း အိမ်အကူများအတွက်",
     "drums.title": "Drums-Up",
-    "drums.time": "11:30 AM မှ 12:30 PM · OKA · အများဆုံး လူ 40 ဦး · ရွှေ့ပြောင်း အိမ်အကူများအတွက်",
+    "drums.time": "11:30 AM မှ 12:30 PM · Dean Ng နှင့်အတူ · OKA · အများဆုံး လူ 40 ဦး · ရွှေ့ပြောင်း အိမ်အကူများအတွက်",
     "carnival.time": "9 AM မှ 6 PM · OKA",
   },
   // Bengali: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
@@ -302,7 +302,7 @@ TulusI18n.register({
     "pickleball.title": "পিকলবল পরিচিতি",
     "pickleball.time": "১০ AM–১১:৩০ AM · Vijai-এর সঙ্গে · OKA · সর্বোচ্চ ২০ জন · প্রবাসী গৃহকর্মীদের জন্য",
     "drums.title": "Drums-Up",
-    "drums.time": "১১:৩০ AM–১২:৩০ PM · OKA · সর্বোচ্চ ৪০ জন · প্রবাসী গৃহকর্মীদের জন্য",
+    "drums.time": "১১:৩০ AM–১২:৩০ PM · Dean Ng-এর সঙ্গে · OKA · সর্বোচ্চ ৪০ জন · প্রবাসী গৃহকর্মীদের জন্য",
     "carnival.time": "৯ AM–৬ PM · OKA",
   },
   // Tamil: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
@@ -361,7 +361,7 @@ TulusI18n.register({
     "pickleball.title": "பிக்கிள்பால் அறிமுகம்",
     "pickleball.time": "10 AM முதல் 11:30 AM · Vijai உடன் · OKA · அதிகபட்சம் 20 பேர் · வெளிநாட்டு வீட்டுப் பணியாளர்களுக்கு",
     "drums.title": "Drums-Up",
-    "drums.time": "11:30 AM முதல் 12:30 PM · OKA · அதிகபட்சம் 40 பேர் · வெளிநாட்டு வீட்டுப் பணியாளர்களுக்கு",
+    "drums.time": "11:30 AM முதல் 12:30 PM · Dean Ng உடன் · OKA · அதிகபட்சம் 40 பேர் · வெளிநாட்டு வீட்டுப் பணியாளர்களுக்கு",
     "carnival.time": "9 AM முதல் 6 PM · OKA",
   },
   // Simplified Chinese: AI-translated and AI-reviewed 17 Oct 2026. NOT native-verified.
@@ -420,7 +420,7 @@ TulusI18n.register({
     "pickleball.title": "匹克球入门",
     "pickleball.time": "10 AM 至 11:30 AM · 由 Vijai 带领 · OKA · 最多 20 人 · 仅限外籍家庭帮佣",
     "drums.title": "Drums-Up",
-    "drums.time": "11:30 AM 至 12:30 PM · OKA · 最多 40 人 · 仅限外籍家庭帮佣",
+    "drums.time": "11:30 AM 至 12:30 PM · 由 Dean Ng 带领 · OKA · 最多 40 人 · 仅限外籍家庭帮佣",
     "carnival.time": "9 AM 至 6 PM · OKA",
   },
 });
