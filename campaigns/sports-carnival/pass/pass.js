@@ -13,7 +13,7 @@
     $('pass-view').hidden = !ref || note === 'pass.missing';
     if (!ref || note === 'pass.missing') return;
     var o = { reference: ref, name: name, title: t('pass.title'), event: t('hero.title'), show: t('pass.show'), logo: logo.naturalWidth ? logo : null,
-      lines: [t('facts.dateFull'), '10:00 AM – 12:00 PM', 'Old Kallang Airport (OKA)', '9 Kallang Airport Way, Singapore 397750'] };
+      lines: [t('facts.dateFull'), '9:00 AM – 6:00 PM', 'Old Kallang Airport (OKA)', '9 Kallang Airport Way, Singapore 397750'] };
     TulusPass.ready([name, o.title, o.show, o.lines[0]].join(' ')).then(function () {
       if (me !== run) return;
       TulusPass.draw($('pass-canvas'), o);

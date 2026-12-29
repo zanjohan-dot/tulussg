@@ -44,14 +44,14 @@ const expect = [
   // [time, slug, status, section]
   ['2026-10-16T12:00:00', 'share-your-story', 'open', 'upcoming'],
   ['2026-10-16T12:00:00', 'share-your-story-migrant-workers', 'coming-soon', 'upcoming'],
-  ['2026-12-29T14:30:00', 'sports-carnival', 'open', 'upcoming'],
-  ['2027-01-08T23:58:59', 'sports-carnival', 'open', 'upcoming'],
-  ['2027-01-08T23:59:00', 'sports-carnival', 'closed', 'upcoming'],
+  ['2026-12-29T14:30:00', 'sports-carnival', 'coming-soon', 'upcoming'],
+  ['2027-01-08T23:58:59', 'sports-carnival', 'coming-soon', 'upcoming'],
+  ['2027-01-08T23:59:00', 'sports-carnival', 'coming-soon', 'upcoming'],
   ['2026-10-25T23:59:59', 'share-your-story-migrant-workers', 'coming-soon', 'upcoming'],
   ['2026-10-26T00:00:00', 'share-your-story-migrant-workers', 'open', 'upcoming'],
   ['2026-11-26T23:59:59', 'share-your-story-migrant-workers', 'open', 'upcoming'],
   ['2026-11-27T00:00:00', 'share-your-story-migrant-workers', 'completed', 'past'],
-  ['2027-01-10T18:00:00', 'sports-carnival', 'closed', 'upcoming'],
+  ['2027-01-10T18:00:00', 'sports-carnival', 'coming-soon', 'upcoming'],
   ['2027-01-11T00:00:00', 'sports-carnival', 'completed', 'past'],
   // D1 (16 Oct 2026): the domestic workers campaign closes by itself at 16 Nov 00:00 SGT
   ['2026-11-15T23:59:59', 'share-your-story', 'open', 'upcoming'],
