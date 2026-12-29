@@ -38,7 +38,7 @@
     });
   }
   function robot() {
-    if (!site || (state !== 'open' && state !== 'full')) return;
+    if (!site || state !== 'open') return;
     var lang = { en: 'en', id: 'id', tl: 'tl', zh: 'zh-cn' }[TulusI18n.lang()] || 'auto'; // no Burmese, Bengali or Tamil at Cloudflare: the label above is ours
     robotLoad().then(function () {
       if (widget !== null && robotLang === lang) return;
@@ -66,11 +66,11 @@
   }
 
   function category() { var c = form.querySelector('[name=category]:checked'); return c ? c.value : ''; }
-  // Why an event cannot be chosen now, or ''. At the Carnival employers do not use a place, so 'full' does not stop them.
+  // Why an event cannot be chosen now, or ''. When the Carnival is full its online registration is closed for everyone: people walk in.
   function why(k) {
     var s = states[k] || 'soon', cat = category();
     if (k !== 'carnival' && cat === 'employer') return 'mdw';
-    return s === 'open' || (s === 'full' && k === 'carnival' && cat === 'employer') ? '' : s;
+    return s === 'open' ? '' : s;
   }
   function chosen() { return EVENTS.filter(function (k) { return $('ev-' + k).checked; }); }
   function eventName(k) { return t('reg.d.' + k); }
@@ -107,8 +107,9 @@
     sel.value = keep;
   }
   function render() {
-    var mode = done ? 'done' : state === 'open' || state === 'full' ? 'form' : 'message';
-    $('reg-done').hidden = mode !== 'done'; form.hidden = mode !== 'form'; $('reg-message').hidden = mode === 'done' || state === 'open';
+    var mode = done ? 'done' : state === 'open' ? 'form' : 'message';
+    $('reg-done').hidden = mode !== 'done'; form.hidden = mode !== 'form'; var over = Date.now() > Date.parse('2027-01-10T18:00:00+08:00'), top = state !== 'open' ? state : !over && (states.carnival === 'full' || states.carnival === 'closed') ? states.carnival : ''; // the Carnival can be full while 17 January is still open
+    $('reg-message').hidden = mode === 'done' || !top;
     if (mode === 'done') {
       $('done-ref').textContent = done.reference;
       $('done-events').textContent = '';
@@ -120,11 +121,10 @@
       $('done-pass').href = '../pass/' + passUrl(done);
       return;
     }
-    var M = { loading: ['reg.loading', ''], error: ['reg.e.load', ''], soon: ['notice.title', 'notice.p'], full: ['reg.full.title', 'reg.full.p'], closed: ['reg.closed.title', 'reg.closed.p'] }[state];
-    if (M) { $('reg-message-title').textContent = t(M[0]); $('reg-message-text').textContent = M[1] && !(state === 'closed' && Date.now() > Date.parse('2027-01-10T18:00:00+08:00')) ? t(M[1]) : ''; } // walk-ins are only for the Carnival
+    var M = { loading: ['reg.loading', ''], error: ['reg.e.load', ''], soon: ['notice.title', 'notice.p'], full: ['reg.full.title', 'reg.full.p'], closed: ['reg.closed.title', 'reg.closed.p'] }[top];
+    if (M) { $('reg-message-title').textContent = t(M[0]); $('reg-message-text').textContent = M[1] && !(top === 'closed' && over) ? t(M[1]) : ''; } // walk-ins are only for the Carnival
     $('reg-retry').hidden = state !== 'error';
-    $('cat-mdw').disabled = state === 'full';
-    if (state === 'full') $('cat-mdw').checked = false;
+    $('ev-gift').hidden = !!states.carnival && states.carnival !== 'open';
     EVENTS.forEach(function (k) {
       var w = why(k), box = $('ev-' + k), note = $('ev-' + k + '-state');
       box.disabled = !!w; if (w) box.checked = false;
